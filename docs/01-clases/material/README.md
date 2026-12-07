@@ -18,6 +18,7 @@ Acá se guarda el **material crudo** de cada clase, tal como lo dio el docente, 
 | [`clase-12-taller-retrospectivas.md`](clase-12-taller-retrospectivas.md) | 12 — Taller de Retrospectivas *(fecha a confirmar)* | `012 - SIPI_Taller Retrospectivas.pdf` — texto extraído con el conector de Google Drive, no con CloudConvert |
 | [`clase-13-taller-diseno-ux-ui.md`](clase-13-taller-diseno-ux-ui.md) | 13 — Taller de Diseño UX/UI *(fecha a confirmar)* | `013_SIPI_Taller Diseño UXUI.pdf` — texto extraído con el conector de Google Drive |
 | [`clase-14-del-codigo-a-la-conversacion.md`](clase-14-del-codigo-a-la-conversacion.md) | 14 — Del código a la conversación (pitch) *(fecha a confirmar)* | `Copy of Del_codigo_a_la_conversacion.pptx.pdf` + `Copy of Kit_estudiantes_Revisado.docx` + `Copy of Ejemplo.docx` — texto extraído con el conector de Google Drive |
+| [`clase-15-workshop-del-codigo-al-producto.md`](clase-15-workshop-del-codigo-al-producto.md) | 15 — Workshop: Del Código al Producto (marketing y video) *(fecha a confirmar)* | `014 - Workshop - Sem.pdf` ⚠️ el archivo dice 014 pero está en la carpeta 015 — texto extraído con el conector de Google Drive |
 
 ---
 

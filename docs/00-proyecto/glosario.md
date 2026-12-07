@@ -464,6 +464,28 @@ prototipo; lo que el usuario **logra**, con la **observación** de su uso; un be
 tiempo"**, con **comparación o datos**. En el cierre se separa **qué podemos sostener hoy** de **qué
 falta validar**.
 
+
+### Concepto Delta ✅ *(Clase 15)*
+Las 3 facetas para *"calibrar el enfoque comercial"* antes de producir un video: **Nicho, Oferta y
+Servicio**, con **público objetivo, transformación y vehículo**. ⬜ El deck no deja claro cómo se
+emparejan.
+
+### Embudo de venta ✅ *(Clase 15)*
+Guía al usuario desde el descubrimiento hasta la adquisición: **atracción** (videos cortos, primera
+interacción) → **consideración** (demo dinámica, generar confianza) → **conversión** (pitch final con
+propuesta de valor diferencial y CTA).
+
+### Fórmula de oro del guion ✅ *(Clase 15)*
+**Gancho inicial → problema → solución → valor diferencial → CTA.** Se baja a imágenes con un
+*storyboard*.
+
+### CTA — Call to Action / Llamada a la acción ✅ *(Clase 15)*
+El cierre que le dice al público qué hacer a continuación. Es el último paso del embudo y de la
+fórmula del guion.
+
+### B-Roll / Inserts ✅ *(Clase 15)*
+Planos detalle del software funcionando (o del hardware) que se graban aparte para enriquecer el
+montaje del video.
 ### Storytelling con datos
 Convertir datos en una historia con inicio, desarrollo y conclusión, para que informen **y**
 persuadan. *"Los datos informan, pero las historias transforman."* ✅ *Clase 05 (2/9)*
