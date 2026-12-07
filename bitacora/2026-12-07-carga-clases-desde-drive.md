@@ -21,13 +21,14 @@
 | 014 | *Del código a la conversación* (pitch) + kit + ejemplo | ✅ Cargada como [Clase 14](../docs/01-clases/clase-14-del-codigo-a-la-conversacion.md) |
 | 015 | *Workshop: Del Código al Producto* (marketing y video) | ✅ Cargada como [Clase 15](../docs/01-clases/clase-15-workshop-del-codigo-al-producto.md) |
 | 016 - Examen Oral 2 | Vacía | — |
-| 017 | Un link de YouTube (habilidades blandas) | ⬜ Pendiente: es un video |
+| 017 | Un link de YouTube (habilidades blandas) | 🟡 Registrada como [Clase 17](../docs/01-clases/clase-17-habilidades-blandas.md), **sin contenido**: YouTube no es accesible desde la sesión |
 
-- **Lo que faltaba en carpetas ya cargadas:** en la 002, un instructivo *Cumplimiento Normativo con un plugin de Claude*; en la 005, dos links a videos de pitch y un póster de *Storytelling con Datos*. ⬜ Pendientes de carga.
+- **Lo que faltaba en carpetas ya cargadas:** en la 002, un instructivo *Cumplimiento Normativo con un plugin de Claude* → ✅ cargado como [complemento de la Clase 02](../docs/01-clases/clase-02-segmentacion-y-problema.md#material-complementario-control-de-cumplimiento-normativo-con-un-plugin-de-claude). En la 005 parecía faltar el póster y dos videos, pero **ya estaban cargados** en la [Clase 05](../docs/01-clases/clase-05-oratoria-y-storytelling.md) (los 10 principios y los links a los videos): la búsqueda inicial de Claude Code fue por nombre de archivo y no los encontró. Se corrigió en el momento.
 - **Se cargó la Clase 12** (Taller de Retrospectivas): material crudo, nota con "Aplicación a FraudLens", glosario e índices. FM eligió cargar **de a una, con revisión**.
 - **Se cargó la Clase 13** (Taller de Diseño UX/UI), después de que FM aprobara la 12. Se sumó a [`wireframes.md`](../docs/05-producto/wireframes.md) que el material ya está y qué pide la consigna.
 - **Se cargó la Clase 14** (Del código a la conversación: cómo presentar un pitch), con su kit y su ejemplo. La bajada a FraudLens apunta al **Final regular del 9/12**: qué fundamenta hoy cada afirmación de FraudLens y una idea principal en borrador.
 - **Se cargó la Clase 15** (Workshop: Del Código al Producto). Se revisó el video de demo existente (40 s, horizontal 1920 × 1080, 30 fps, con audio) contra lo que pide el workshop.
+- **Se registró la Clase 17** (solo un link a un video, sin contenido) y **se cargó el complemento de la Clase 02** (control de cumplimiento normativo con un plugin de Claude), marcando que la parte de resultados es salida de la IA y no fuente legal.
 
 ## Qué se definió
 
@@ -40,7 +41,8 @@
 | Tarea | Responsable | Para cuándo |
 |---|---|---|
 | Revisar la Clase 12 | FM | ⬜ |
-| Cargar la clase 17 y los extras de 002 y 005 | FM con Claude Code | ⬜ |
+| Ver el video de la Clase 17 y contar qué se dio | ⬜ alguien que estuvo | ⬜ |
+| Decidir si se corre el control de cumplimiento normativo para FraudLens (y declararlo si se usa) | Equipo | ⬜ |
 | Revisar la Clase 15 | FM | ⬜ |
 | Revisar la Clase 14 y decidir si el deck del Final se pasa por el kit | FM · equipo | antes del 9/12 |
 | Revisar la Clase 13 | FM | ⬜ |
@@ -56,5 +58,5 @@
 
 ## Archivos tocados
 
-- Nuevos: `docs/01-clases/clase-12-taller-retrospectivas.md` · `docs/01-clases/material/clase-12-taller-retrospectivas.md` · `docs/01-clases/clase-13-taller-diseno-ux-ui.md` · `docs/01-clases/material/clase-13-taller-diseno-ux-ui.md` · `docs/01-clases/clase-14-del-codigo-a-la-conversacion.md` · `docs/01-clases/material/clase-14-del-codigo-a-la-conversacion.md` · `docs/01-clases/clase-15-workshop-del-codigo-al-producto.md` · `docs/01-clases/material/clase-15-workshop-del-codigo-al-producto.md` · esta bitácora
-- Modificados: `docs/01-clases/README.md` · `docs/01-clases/material/README.md` · `docs/00-proyecto/glosario.md` · `docs/04-metodologia/retrospectivas.md` · `docs/05-producto/wireframes.md` · `bitacora/README.md` · `registro/historial-aportes.md` · `docs/00-proyecto/declaracion-uso-ia.md`
+- Nuevos: `docs/01-clases/clase-12-taller-retrospectivas.md` · `docs/01-clases/material/clase-12-taller-retrospectivas.md` · `docs/01-clases/clase-13-taller-diseno-ux-ui.md` · `docs/01-clases/material/clase-13-taller-diseno-ux-ui.md` · `docs/01-clases/clase-14-del-codigo-a-la-conversacion.md` · `docs/01-clases/material/clase-14-del-codigo-a-la-conversacion.md` · `docs/01-clases/clase-15-workshop-del-codigo-al-producto.md` · `docs/01-clases/material/clase-15-workshop-del-codigo-al-producto.md` · `docs/01-clases/clase-17-habilidades-blandas.md` · `docs/01-clases/material/clase-17-habilidades-blandas.md` · `docs/01-clases/material/clase-02-cumplimiento-normativo-plugin-claude.md` · esta bitácora
+- Modificados: `docs/01-clases/clase-02-segmentacion-y-problema.md` · `docs/01-clases/README.md` · `docs/01-clases/material/README.md` · `docs/00-proyecto/glosario.md` · `docs/04-metodologia/retrospectivas.md` · `docs/05-producto/wireframes.md` · `bitacora/README.md` · `registro/historial-aportes.md` · `docs/00-proyecto/declaracion-uso-ia.md`

@@ -6,6 +6,7 @@ Acá se guarda el **material crudo** de cada clase, tal como lo dio el docente, 
 |---|---|---|
 | [`clase-01-mvp.md`](clase-01-mvp.md) | 01 — MVP, problema, equipos | `001__SIP_Clase__01Vp_MVP_v1.2_1.pdf` |
 | [`clase-02-segmentacion.md`](clase-02-segmentacion.md) | 02 — Segmentación de usuarios y target | `002__PPT_Clase__02Vp_Segmento.pdf` |
+| [`clase-02-cumplimiento-normativo-plugin-claude.md`](clase-02-cumplimiento-normativo-plugin-claude.md) | 02 — Complemento: control de cumplimiento normativo con un plugin de Claude | Documento de Google `Cumplimiento Normativo - Plugin de Claude v1.0` — leído con el conector de Google Drive. ⚠️ La segunda parte es salida de la IA, no fuente legal |
 | [`clase-03-seleccion-problema.md`](clase-03-seleccion-problema.md) | 03 — Complemento: Selección de Problema | `Clase_03__Complemento_Seleccio_n_Problema.pdf` |
 | [`clase-04-design-thinking.md`](clase-04-design-thinking.md) | 04 — Design Thinking y User Research | `004__Clase_04_SIPI_Design_Thinking.pdf` |
 | [`clase-05-taller-de-oratoria.md`](clase-05-taller-de-oratoria.md) | 05 — Taller de Oratoria *(2/9)* | `005__Clase_05__Taller_de_Oratoria` |
@@ -19,6 +20,7 @@ Acá se guarda el **material crudo** de cada clase, tal como lo dio el docente, 
 | [`clase-13-taller-diseno-ux-ui.md`](clase-13-taller-diseno-ux-ui.md) | 13 — Taller de Diseño UX/UI *(fecha a confirmar)* | `013_SIPI_Taller Diseño UXUI.pdf` — texto extraído con el conector de Google Drive |
 | [`clase-14-del-codigo-a-la-conversacion.md`](clase-14-del-codigo-a-la-conversacion.md) | 14 — Del código a la conversación (pitch) *(fecha a confirmar)* | `Copy of Del_codigo_a_la_conversacion.pptx.pdf` + `Copy of Kit_estudiantes_Revisado.docx` + `Copy of Ejemplo.docx` — texto extraído con el conector de Google Drive |
 | [`clase-15-workshop-del-codigo-al-producto.md`](clase-15-workshop-del-codigo-al-producto.md) | 15 — Workshop: Del Código al Producto (marketing y video) *(fecha a confirmar)* | `014 - Workshop - Sem.pdf` ⚠️ el archivo dice 014 pero está en la carpeta 015 — texto extraído con el conector de Google Drive |
+| [`clase-17-habilidades-blandas.md`](clase-17-habilidades-blandas.md) | 17 — Habilidades blandas *(fecha a confirmar)* | `Link-Habilidades-Blandas.txt` — solo un link a un video de YouTube, **sin contenido cargado** |
 
 ---
 

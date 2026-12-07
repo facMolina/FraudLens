@@ -4,7 +4,7 @@
 |---|---|
 | **Fecha** | ⬜ *(completar)* |
 | **Docente** | Daniel Britez |
-| **Material crudo** | [`material/clase-02-segmentacion.md`](material/clase-02-segmentacion.md) |
+| **Material crudo** | [`material/clase-02-segmentacion.md`](material/clase-02-segmentacion.md) · complemento: [control de cumplimiento normativo con un plugin de Claude](material/clase-02-cumplimiento-normativo-plugin-claude.md) *(cargado el 2026-12-07)* |
 | **Cargada por** | Facundo Molina |
 | **Fecha de carga** | 2026-09-02 |
 
@@ -94,6 +94,36 @@ Técnica de análisis de causa raíz proveniente de **Lean**.
 
 > ⚠️ **Hueco:** la frase está parcialmente cortada en la conversión. El sentido es claro, la
 > redacción textual no.
+
+---
+
+## Material complementario: control de cumplimiento normativo con un plugin de Claude
+
+> 📚 **Cargado el 2026-12-07** (FM, con Claude Code y el conector de Google Drive). Estaba en la carpeta
+> `002 - Clase` del Drive de la cátedra y no se había cargado. **No figura el autor.**
+> Material: [`material/clase-02-cumplimiento-normativo-plugin-claude.md`](material/clase-02-cumplimiento-normativo-plugin-claude.md).
+
+**Qué es.** Un instructivo para usar el plugin **"Legal"** de Claude (Configuración → Plugins →
+Anthropic → Legal) y su comando **`/legal:compliance-check`**: se describe la idea del proyecto, dónde
+funciona y el formato de salida, y el plugin devuelve una lista de consideraciones legales ordenadas
+por prioridad. Trae un ejemplo completo: una app para un consultorio odontológico con pacientes
+menores de edad en CABA.
+
+> ⚠️ **La segunda parte del documento es la salida de la IA, no una fuente legal.** Tiene referencias
+> que hay que verificar antes de citarlas. Dos ejemplos *(observación de Claude Code, a verificar)*:
+> nombra a la **AEPD**, que es la agencia **española** de protección de datos (en Argentina el control
+> de datos personales lo tiene la **AAIP**), y compara con un artículo del **GDPR**, que es europeo. Las
+> leyes que cita no se verificaron una por una. **Ninguna norma de ese ejemplo se usa en un documento
+> de FraudLens sin ir a la fuente primaria.**
+
+> 🎯 **Aplicado a FraudLens** *(S, sugerencia de Claude Code)*:
+> - El repo ya trabaja una norma: las Comunicaciones **"A" 8471 y "A" 8473 del BCRA** sobre gestión del
+>   riesgo de fraude ([`problema.md`](../05-producto/problema.md)). **Lo que no tiene es un análisis de
+>   protección de datos personales**, y FraudLens procesa transacciones con identificador de usuario,
+>   monto, comercio y país.
+> - El mismo comando se podría correr para FraudLens como punto de partida. ⬜ Lo decide el equipo, y
+>   si se usa, **va en la [declaración de uso de IA](../00-proyecto/declaracion-uso-ia.md)** y el resultado
+>   se verifica con las fuentes.
 
 ---
 
