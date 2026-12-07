@@ -439,6 +439,31 @@ Hay **Taller de Oratoria** y **Taller de Escritura** en el bloque de planificaci
 ### Elevator Pitch
 Presentación de una idea en **20 segundos** — lo que dura un viaje en ascensor. ✅ *Clase 05 (2/9)*
 
+⚠️ La **Clase 14** lo define distinto: *"una exposición ultracorta de entre **30 y 60 segundos** (lo que
+duraría un viaje en ascensor), pensada para resumir la identidad y el valor de una idea de forma
+rápida"*. Las dos son material de la cátedra; no se eligió una.
+
+### Pitch ✅ *(Clase 14)*
+*"Una presentación verbal y visual breve y persuasiva con la que se busca explicar una idea, proyecto
+o negocio para captar el interés de inversores, clientes o socios."* Tipos: **Elevator Pitch**,
+**Pitch Deck** (3 a 5 minutos de diapositivas con problema, solución, mercado y equipo), **Pitch de
+Ventas** y **Pitch Cinematográfico**.
+
+### Recorrido del pitch ✅ *(Clase 14)*
+Cinco partes: **contexto y necesidad → solución → valor → fundamento → cierre y siguiente paso**. Para
+5 minutos, la clase propone: contexto 0:30, solución 1:15, valor 0:45, evidencia y límites 1:15, cierre
+0:45 y 0:30 de margen.
+
+### Filtro de 5 preguntas ✅ *(Clase 14)*
+Antes de diseñar el pitch: ¿para qué presento? ¿quién escucha y qué sabe? ¿qué necesita comprender?
+¿qué dudas puede tener? ¿qué idea quiero que recuerde?
+
+### Fundamento de una afirmación ✅ *(Clase 14)*
+Cada afirmación necesita su prueba: lo que el producto **permite** se fundamenta con el recorrido del
+prototipo; lo que el usuario **logra**, con la **observación** de su uso; un beneficio como **"ahorra
+tiempo"**, con **comparación o datos**. En el cierre se separa **qué podemos sostener hoy** de **qué
+falta validar**.
+
 ### Storytelling con datos
 Convertir datos en una historia con inicio, desarrollo y conclusión, para que informen **y**
 persuadan. *"Los datos informan, pero las historias transforman."* ✅ *Clase 05 (2/9)*

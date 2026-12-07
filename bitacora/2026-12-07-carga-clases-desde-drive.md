@@ -18,7 +18,7 @@
 | 011 | *Taller Madera de Líder* (PDF, 81 MB) | ❌ **Sin texto extraíble** (PDF de imágenes) |
 | 012 | *Taller de Retrospectivas* + *Gauntlet Loop Prompt* | ✅ Cargada como [Clase 12](../docs/01-clases/clase-12-taller-retrospectivas.md) |
 | 013 | *Taller de Diseño UX/UI* | ✅ Cargada como [Clase 13](../docs/01-clases/clase-13-taller-diseno-ux-ui.md) |
-| 014 | *Del código a la conversación* (pitch) + kit + ejemplo | ⬜ Pendiente de carga |
+| 014 | *Del código a la conversación* (pitch) + kit + ejemplo | ✅ Cargada como [Clase 14](../docs/01-clases/clase-14-del-codigo-a-la-conversacion.md) |
 | 015 | *Workshop: Del Código al Producto* (marketing y video) | ⬜ Pendiente de carga |
 | 016 - Examen Oral 2 | Vacía | — |
 | 017 | Un link de YouTube (habilidades blandas) | ⬜ Pendiente: es un video |
@@ -26,6 +26,7 @@
 - **Lo que faltaba en carpetas ya cargadas:** en la 002, un instructivo *Cumplimiento Normativo con un plugin de Claude*; en la 005, dos links a videos de pitch y un póster de *Storytelling con Datos*. ⬜ Pendientes de carga.
 - **Se cargó la Clase 12** (Taller de Retrospectivas): material crudo, nota con "Aplicación a FraudLens", glosario e índices. FM eligió cargar **de a una, con revisión**.
 - **Se cargó la Clase 13** (Taller de Diseño UX/UI), después de que FM aprobara la 12. Se sumó a [`wireframes.md`](../docs/05-producto/wireframes.md) que el material ya está y qué pide la consigna.
+- **Se cargó la Clase 14** (Del código a la conversación: cómo presentar un pitch), con su kit y su ejemplo. La bajada a FraudLens apunta al **Final regular del 9/12**: qué fundamenta hoy cada afirmación de FraudLens y una idea principal en borrador.
 
 ## Qué se definió
 
@@ -38,7 +39,8 @@
 | Tarea | Responsable | Para cuándo |
 |---|---|---|
 | Revisar la Clase 12 | FM | ⬜ |
-| Cargar las clases 14, 15 y 17 y los extras de 002 y 005 | FM con Claude Code | ⬜ |
+| Cargar las clases 15 y 17 y los extras de 002 y 005 | FM con Claude Code | ⬜ |
+| Revisar la Clase 14 y decidir si el deck del Final se pasa por el kit | FM · equipo | antes del 9/12 |
 | Revisar la Clase 13 | FM | ⬜ |
 | Conseguir otra forma de leer la Clase 11 (capturas o resumen) | FM | ⬜ |
 | Confirmar las fechas de las clases 11 a 17 | Equipo | ⬜ |
@@ -48,8 +50,9 @@
 
 - En la Clase 12 no llegaron las respuestas a "¿quiénes participan?" y "¿quién facilita?" (eran imágenes).
 - El deck de la Clase 12 lo firma el **Ing. Juan Carlos Montero**, no el docente titular.
+- La Clase 05 define el Elevator Pitch como 20 segundos y la Clase 14 como 30 a 60. Quedaron las dos.
 
 ## Archivos tocados
 
-- Nuevos: `docs/01-clases/clase-12-taller-retrospectivas.md` · `docs/01-clases/material/clase-12-taller-retrospectivas.md` · `docs/01-clases/clase-13-taller-diseno-ux-ui.md` · `docs/01-clases/material/clase-13-taller-diseno-ux-ui.md` · esta bitácora
+- Nuevos: `docs/01-clases/clase-12-taller-retrospectivas.md` · `docs/01-clases/material/clase-12-taller-retrospectivas.md` · `docs/01-clases/clase-13-taller-diseno-ux-ui.md` · `docs/01-clases/material/clase-13-taller-diseno-ux-ui.md` · `docs/01-clases/clase-14-del-codigo-a-la-conversacion.md` · `docs/01-clases/material/clase-14-del-codigo-a-la-conversacion.md` · esta bitácora
 - Modificados: `docs/01-clases/README.md` · `docs/01-clases/material/README.md` · `docs/00-proyecto/glosario.md` · `docs/04-metodologia/retrospectivas.md` · `docs/05-producto/wireframes.md` · `bitacora/README.md` · `registro/historial-aportes.md` · `docs/00-proyecto/declaracion-uso-ia.md`
