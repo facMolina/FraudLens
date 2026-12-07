@@ -55,6 +55,7 @@ parte del MVP ni cambian el segmento objetivo de la decisión 0004.
 
 - La tarjeta de Trello exige que **cada demo** corra contra la API desplegada y muestre los 3 casos:
   `APPROVED`, `REJECTED` con alerta y motivos, y falla de la API (fail-closed).
+- La presentación del Final regular (9/12) está en [Canva](https://canva.link/uquesoyl0g5wknc) *(FGR, 2026-12-07)*.
 - El video ya existe: [`fraudlens-demo-40s.mp4`](../05-producto/demo/fraudlens-demo-40s.mp4) (40 s),
   y muestra la billetera y la tienda de Tiendanube.
 - **Sigue abierto:**
