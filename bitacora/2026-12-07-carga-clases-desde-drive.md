@@ -35,6 +35,7 @@
 | Pregunta | Respuesta de FM |
 |---|---|
 | Cómo se cargan las clases | **De a una, con revisión** (alternativas descartadas: todas juntas · solo el material crudo) |
+| Clase 11 (*Taller Madera de Líder*, PDF sin texto) | **Queda pendiente: no es relevante para la entrega** (alternativa descartada: cargarla con capturas o un resumen) |
 
 ## Qué quedó pendiente
 
@@ -46,7 +47,7 @@
 | Revisar la Clase 15 | FM | ⬜ |
 | Revisar la Clase 14 y decidir si el deck del Final se pasa por el kit | FM · equipo | antes del 9/12 |
 | Revisar la Clase 13 | FM | ⬜ |
-| Conseguir otra forma de leer la Clase 11 (capturas o resumen) | FM | ⬜ |
+| ~~Conseguir otra forma de leer la Clase 11~~ → **queda pendiente**: FM decidió que *"no es relevante para la entrega"* (2026-12-07) | — | — |
 | Confirmar las fechas de las clases 11 a 17 | Equipo | ⬜ |
 | Decidir si se ajusta la plantilla de retro al taller (1 o 2 temas vs. "máximo 3 acciones") | Equipo | ⬜ |
 
