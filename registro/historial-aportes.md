@@ -122,6 +122,7 @@ Tipos de aporte: `Documentación` · `Clase` · `Research` · `Producto` · `Dis
 | 2026-12-07 | FM | Documentación | Carga de la **Clase 14 — Del código a la conversación** (pitch, kit de 2 hojas y ejemplo) con bajada al Final regular: qué fundamenta cada afirmación de FraudLens y una idea principal en borrador, con asistencia de Claude Code | [Clase 14](../docs/01-clases/clase-14-del-codigo-a-la-conversacion.md) |
 | 2026-12-07 | FM | Documentación | Carga de la **Clase 15 — Workshop: Del Código al Producto** (marketing y video: embudo de venta, fórmula del guion, producción y edición) con contraste contra el video de demo existente, con asistencia de Claude Code | [Clase 15](../docs/01-clases/clase-15-workshop-del-codigo-al-producto.md) |
 | 2026-12-07 | FM | Documentación | Registro de la **Clase 17** (solo un link a un video, sin contenido) y carga del **complemento de la Clase 02**: instructivo de control de cumplimiento normativo con un plugin de Claude, con la advertencia de que el ejemplo es salida de la IA y no fuente legal | [Clase 17](../docs/01-clases/clase-17-habilidades-blandas.md) · [Clase 02](../docs/01-clases/clase-02-segmentacion-y-problema.md) |
+| 2026-12-07 | FM | Entrega | Revisión de la presentación del Final contra las preguntas del docente y **análisis de mercado** de cómo integrar modelos de IA más potentes cuidando el costo de tokens (Sift, Stripe, Mastercard, AWS, Microsoft, Anthropic, OpenAI, FrugalGPT), con asistencia de Claude Code | [Análisis](../docs/05-producto/analisis-mercado-ia-y-costo-de-tokens.md) · [Bitácora](../bitacora/2026-12-07-preparacion-final.md) |
 
 ---
 
@@ -134,7 +135,7 @@ Tipos de aporte: `Documentación` · `Clase` · `Research` · `Producto` · `Dis
 | Diaz Valdez, Mateo (MDV) | 11 | 2026-10-28 |
 | Guerrero Rojas, Francisco Daniel (FGR) | 12 | 2026-11-25 |
 | Lewinzon, Mateo (ML) | 4 | 2026-09-16 |
-| Molina, Facundo Roman (FM) | 56 | 2026-12-07 |
+| Molina, Facundo Roman (FM) | 57 | 2026-12-07 |
 
 > ⚠️ Faltan cargar los aportes previos de **MDV**, y las fechas exactas de los aportes marcados
 > como *(previo)*.
