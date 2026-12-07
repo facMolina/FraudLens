@@ -118,6 +118,7 @@ Tipos de aporte: `Documentación` · `Clase` · `Research` · `Producto` · `Dis
 | 2026-11-25 | FGR | Producto | Specs en borrador de dos demos cliente de FraudLens (billetera virtual y e-commerce en Tiendanube), con asistencia de Claude Code; tarjeta de Trello con vencimiento 9/12 y decisión 0008 (construir las dos, sin 6 Sombreros). **Specs y decisión sin validar por el equipo** | [Decisión 0008](../docs/03-decisiones/0008-demos-billetera-y-tiendanube.md) · [Tarjeta](https://trello.com/c/LqVQdkQu) · [Bitácora](../bitacora/2026-11-25-demos-billetera-tiendanube.md) |
 | 2026-12-07 | FGR | Entrega | Link al deck del Final regular (Canva) y borrador del guion de la demo de integración (billetera → Tiendanube, ≈ 90 s), con asistencia de Claude Code; **valores calibrados pendientes** | [Guion](../docs/02-entregables/presentacion-final/guion-demo.md) · [Tarjeta](https://trello.com/c/LqVQdkQu) · [Bitácora](../bitacora/2026-12-07-guion-demo-final.md) |
 | 2026-12-07 | FM | Documentación | Inventario de las 17 carpetas de clase del Drive de la cátedra (qué faltaba en el repo) y carga de la **Clase 12 — Taller de Retrospectivas** con bajada a FraudLens y glosario, con asistencia de Claude Code y el conector de Google Drive | [Clase 12](../docs/01-clases/clase-12-taller-retrospectivas.md) · [Bitácora](../bitacora/2026-12-07-carga-clases-desde-drive.md) |
+| 2026-12-07 | FM | Documentación | Carga de la **Clase 13 — Taller de Diseño UX/UI** (UX, UI, wireframes y su fidelidad, patrones de lectura, responsive, patrones de diseño) con bajada a FraudLens y contraste con los wireframes existentes, con asistencia de Claude Code | [Clase 13](../docs/01-clases/clase-13-taller-diseno-ux-ui.md) |
 
 ---
 
@@ -130,7 +131,7 @@ Tipos de aporte: `Documentación` · `Clase` · `Research` · `Producto` · `Dis
 | Diaz Valdez, Mateo (MDV) | 11 | 2026-10-28 |
 | Guerrero Rojas, Francisco Daniel (FGR) | 12 | 2026-11-25 |
 | Lewinzon, Mateo (ML) | 4 | 2026-09-16 |
-| Molina, Facundo Roman (FM) | 52 | 2026-12-07 |
+| Molina, Facundo Roman (FM) | 53 | 2026-12-07 |
 
 > ⚠️ Faltan cargar los aportes previos de **MDV**, y las fechas exactas de los aportes marcados
 > como *(previo)*.

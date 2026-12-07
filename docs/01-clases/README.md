@@ -16,6 +16,7 @@ Una nota por clase. Cada nota tiene la misma estructura para poder compararlas y
 | 09 | Agile · Scrum · Kanban · Estimación | **23/9** | ✅ [clase-09-agile-scrum-kanban.md](clase-09-agile-scrum-kanban.md) | [📄](material/clase-09-agile-scrum-kanban.md) | Agilidad, Scrum (roles y reuniones), Kanban, WIP, Lead/Cycle Time, Story Points, Planning Poker, reglas de sprint de la cátedra |
 | 10 | User Story Mapping · Backlog · User Flow · Historias de Usuario | **30/9** | ✅ [clase-10-user-story-mapping-y-backlog.md](clase-10-user-story-mapping-y-backlog.md) | [📄](material/clase-10-user-story-mapping-backlog.md) | USM, Product Backlog, User Flow, HU y 3 C's, criterios de aceptación, INVEST, MoSCoW, Épicas, SPIDR |
 | 12 | Taller de Retrospectivas *(Ing. Juan Carlos Montero)* | ⬜ *(14/10 según MDV)* | ✅ [clase-12-taller-retrospectivas.md](clase-12-taller-retrospectivas.md) | [📄](material/clase-12-taller-retrospectivas.md) | La retro, los 5 pasos, premisa de la retro, Retrospectiva Clásica, Start / Stop / Continue |
+| 13 | Taller de Diseño UX/UI *(Ing. Juan Carlos Montero)* | ⬜ *(21/10 según el cronograma)* | ✅ [clase-13-taller-diseno-ux-ui.md](clase-13-taller-diseno-ux-ui.md) | [📄](material/clase-13-taller-diseno-ux-ui.md) | UX, UI, wireframe (baja, media y alta fidelidad), escaneo, patrones de lectura F y Z, responsive, patrones de diseño |
 
 > ⚠️ **Ojo con la numeración ([P-20](../00-proyecto/preguntas-abiertas.md#p-20)):** el **#** de esta
 > tabla es el del **deck del docente**, no el del cronograma. El cronograma llama "Clase 5" al 2/9

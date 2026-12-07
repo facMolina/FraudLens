@@ -335,8 +335,35 @@ en otra HU** (ej.: ¿podemos integrarnos con Mercado Pago?).
 
 ## Diseño y experiencia
 
-### UX / UI · Heurísticas 🔜 *(Bloque 2)*
-Experiencia de usuario e interfaz. Hay un **Taller de Diseño UX/UI** en el Sprint 2.
+### UX — User Experience ✅ *(Clase 13)*
+*"Conjunto de metodologías orientadas a diseñar un servicio o producto desde la perspectiva de quién
+será el usuario final, no desde quién lo está desarrollando."* **No se puede hacer UX sin tener en
+cuenta al usuario.**
+
+### UI — User Interface ✅ *(Clase 13)*
+*"Con lo que los usuarios interactúan de forma directa, la capa externa de un producto digital."*
+
+### Heurísticas 🔜
+Se usaron las **heurísticas de Nielsen** para revisar el prototipo de FGR ([`prototipo.md`](../05-producto/prototipo.md)).
+⬜ **El Taller de Diseño UX/UI (Clase 13) no las menciona en el texto que llegó**: no hay definición de la cátedra.
+
+### Wireframe ✅ *(Clase 13)*
+*"Un boceto donde se representa visualmente, de una forma muy sencilla y esquemática, la estructura de
+una interfaz."* Digital o a mano. Según su fidelidad: **baja** (bocetos rápidos, solo estructura),
+**media** (iconografía básica y textos, sin colores ni imágenes reales; sirve para validar navegación y
+funcionalidad) o **alta** (muy cercano al producto final, puede tener interacciones simuladas).
+
+### Escaneo · Patrones de lectura (F y Z) ✅ *(Clase 13)*
+Los usuarios **no leen palabra por palabra: escanean** buscando palabras clave, y leen en detalle
+después. Los **patrones de lectura** (en F o en Z) son modelos de organización del contenido que guían
+la atención del usuario.
+
+### Diseño responsive ✅ *(Clase 13, mencionado)*
+Diseño que se adapta a PC, tablet y celular. ⬜ El deck lo muestra con imágenes, sin definición en texto.
+
+### Patrones de diseño ✅ *(Clase 13)*
+*"Soluciones reutilizables a problemas comunes de software, actuando como planos para crear código
+eficiente y mantenible."* Guías de referencia: material.io (Android) y la de Apple (iOS).
 
 ### Segmentación de usuarios / Target ✅ *(Clase 2)*
 Definir a quién le hablamos. Ver la sección [Segmentación y problema](#segmentación-y-problema-clases-2-y-3).

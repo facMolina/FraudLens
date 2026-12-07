@@ -56,5 +56,8 @@ una transacción es riesgosa, cargar una), después lo de soporte.
    [`problema.md`](problema.md) antes de usarlas en una entrega.
 2. **El archivo de Figma se llama "Sin título"** y es de la cuenta de MDV. Hay que renombrarlo y
    compartirlo con el equipo para que lo puedan abrir.
-3. **Falta cargar el material de la clase del 21/10** (Taller UX/UI) para ver si el docente pidió un
-   formato de wireframe en particular.
+3. ~~Falta cargar el material de la clase del 21/10~~ → **cargado el 2026-12-07** como
+   [Clase 13](../01-clases/clase-13-taller-diseno-ux-ui.md). La consigna del taller pide wireframes que
+   tengan en cuenta **los patrones de lectura y de diseño**, **la fidelidad** y **que sean viables en
+   código**. No pide un formato fijo. El contraste con estos wireframes está en la
+   [sección 3 de la clase](../01-clases/clase-13-taller-diseno-ux-ui.md#3-aplicación-a-fraudlens).
