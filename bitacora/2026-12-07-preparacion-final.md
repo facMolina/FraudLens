@@ -21,14 +21,17 @@
 | Reparto | **Como en el 2° Parcial** |
 | QR | Una **pantalla nueva para celular** en la app, con datos ficticios, para mostrar el producto |
 | Plataforma de la v2 | La que no limite animaciones ni profesionalismo; FM valida el contenido |
-| Tipografía | La oficial de la identidad de FraudLens (pendiente de confirmar cuál es) |
+| Tipografía | **IBM Plex Sans** (+ IBM Plex Mono para IDs) en **todo**. Quedó registrado en [`paleta.md`](../docs/05-producto/identidad/paleta.md#tipografía) |
+| Video de demo de 40 s | **A re-evaluar**: tiene mucha información, cuesta leerlo y comentarlo encima. Falta decidir qué se hace |
+| Intro | Guion aprobado por FM. Tiene que ser un **video con música y una voz más profesional**, más rápido y con animaciones al estilo del video de demo |
 
 ## Qué quedó pendiente
 
 | Tarea | Responsable | Para cuándo |
 |---|---|---|
 | Elegir la opción de IA y costo de tokens (6 Sombreros + decisión 0009) | Equipo | ⬜ |
-| Confirmar la tipografía oficial | FM | antes del 9/12 |
+| Decidir qué se hace con el video de demo de 40 s | Equipo | antes del 9/12 |
+| Producir el video de la intro (voz y música) | FM con Claude Code | antes del 9/12 |
 | Armar la v2 de la presentación | FM con Claude Code | antes del 9/12 |
 | Pantalla para celular del QR en el repo del MVP | FM con Claude Code | antes del 9/12 |
 
@@ -40,4 +43,4 @@
 ## Archivos tocados
 
 - Nuevos: `docs/05-producto/analisis-mercado-ia-y-costo-de-tokens.md` · esta bitácora
-- Modificados: `docs/05-producto/README.md` · `bitacora/README.md` · `registro/historial-aportes.md` · `docs/00-proyecto/declaracion-uso-ia.md`
+- Modificados: `docs/05-producto/identidad/paleta.md` · `docs/05-producto/identidad/propuesta-canva.md` · `docs/05-producto/README.md` · `bitacora/README.md` · `registro/historial-aportes.md` · `docs/00-proyecto/declaracion-uso-ia.md`

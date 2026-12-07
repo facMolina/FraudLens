@@ -80,8 +80,8 @@ así que son editables y escalan sin pérdida. Los paths quedan acá para poder 
 
 - ⬜ **Corregir el rojo CRITICAL en modo oscuro:** `#DC2626` mide **4.02:1** y no llega al mínimo
   AA de 4.5. Ver [`paleta.md`](paleta.md).
-- ⬜ **Elegir entre Inter e IBM Plex Sans** para la tipografía de UI del producto — es una decisión
-  distinta del wordmark del logo, que ya está resuelto en el board.
+- ✅ ~~Elegir entre Inter e IBM Plex Sans~~ → **IBM Plex Sans** (FM, 2026-12-07). Ver [`paleta.md`](paleta.md#tipografía).
+  El wordmark del logo sigue siendo el del board.
 
 ## ⚠️ Deuda técnica del material
 

@@ -83,7 +83,12 @@ es crítica, la paleta funciona. Si no, no.
 
 ## Tipografía
 
-⬜ **Sin decidir.** Candidatas: **Inter** o **IBM Plex Sans**, más una monoespaciada
-(**IBM Plex Mono** o **JetBrains Mono**) para los `TRANSACTION ID`.
+✅ **IBM Plex Sans**, con **IBM Plex Mono** para los `TRANSACTION ID` y otros identificadores.
+*Decidido por FM el 2026-12-07* para que **todo** use la misma tipografía (presentaciones, materiales
+y producto). Antes estaba sin decidir entre Inter e IBM Plex Sans.
+
+> ⚠️ **Dónde todavía no se usa** *(a la fecha de la decisión)*: la app del MVP usa **DM Sans**, el deck
+> del 2° Parcial usó **Inter**, y el Canva del Final no respetó esta tipografía (FM). El wordmark del
+> logo es **Arimo Bold** ([`logo/README.md`](logo/README.md)), que es parte del logo.
 
 **Verificar en el archivo real** —no en una lámina generada— que `0/O` y `1/l/I` se distinguen.
