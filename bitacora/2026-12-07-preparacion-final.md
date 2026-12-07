@@ -13,6 +13,7 @@
 - FM pidió un **análisis de mercado** sobre cómo integrar modelos de IA más potentes cuidando el costo de tokens, con ejemplos de empresas reconocidas. Quedó en [`analisis-mercado-ia-y-costo-de-tokens.md`](../docs/05-producto/analisis-mercado-ia-y-costo-de-tokens.md).
 
 - Se produjo la **intro narrada** del Final: voz de ElevenLabs generada por FM, música aportada por FM, y animación y edición con Claude Code. FM la aprobó. Quedó en [`docs/05-producto/demo/`](../docs/05-producto/demo/intro/README.md).
+- Se re-editó el **video de demo** con las pantallas recreadas en HTML y en IBM Plex Sans, en dos versiones: con música suave (46 s, la elegida) y narrada (43,5 s, voz generada por FM con ElevenLabs).
 - FM armó en otra sesión de Claude Code la **pantalla para celular del QR** en el repo del MVP: [PR #24](https://github.com/mateolewinzon/fraudlens/pull/24), rama `feat/demo-movil-qr`. Según el resumen de esa sesión:
   - ruta `/demo`, sólo de lectura y con datos ficticios, que reutiliza los datos de la vista previa;
   - transacciones que llegan en vivo, filtros por decisión y por riesgo, y detalle de cada una;
@@ -37,13 +38,14 @@
 | Intro | Guion aprobado por FM. Tiene que ser un **video con música y una voz más profesional**, más rápido y con animaciones al estilo del video de demo → **hecho y aprobado por FM**: [`intro-fraudlens.mp4`](../docs/05-producto/demo/intro-fraudlens.mp4) |
 | Cantidad de respuestas de la encuesta en la intro | **No se muestra en pantalla** (FM). Si el docente la pregunta, se responde con el dato real |
 | Video de demo de 40 s (decisión) | **Re-editarlo más simple** (FM): menos texto por pantalla, más lento, pocos momentos clave con un título grande cada uno |
+| Pantallas del video de demo v2 | **Recrearlas en HTML** con IBM Plex Sans (FM), con pie "Pantallas recreadas a partir del MVP · datos de prueba" |
+| Versión del video de demo v2 | Se hicieron dos, con música suave y narrada. **Va la de música** (FM) y se guardan las dos en el repo → [`demo-v2/`](../docs/05-producto/demo/demo-v2/README.md) |
 
 ## Qué quedó pendiente
 
 | Tarea | Responsable | Para cuándo |
 |---|---|---|
 | Elegir la opción de IA y costo de tokens (6 Sombreros + decisión 0009) | Equipo | ⬜ |
-| Re-editar el video de demo de 40 s, más simple | FM con Claude Code | antes del 9/12 |
 | Registrar de qué sitio salió la música de la intro y su licencia | FM | antes del 9/12 |
 | Revisar y mergear el PR #24 del MVP (pantalla `/demo` del QR) y probar la URL de producción desde un celular con datos móviles | Equipo | antes del 9/12 |
 | Plan B del QR si falla internet en el aula | ⬜ | antes del 9/12 |
@@ -56,5 +58,5 @@
 
 ## Archivos tocados
 
-- Nuevos: `docs/05-producto/demo/intro-fraudlens.mp4` y `docs/05-producto/demo/intro/` (escenas, script y README) · `docs/05-producto/analisis-mercado-ia-y-costo-de-tokens.md` · `docs/05-producto/identidad/fuentes/` (IBM Plex Sans, licencia OFL) · esta bitácora
+- Nuevos: `docs/05-producto/demo/demo-fraudlens-musica.mp4`, `demo-fraudlens-narrado.mp4` y `demo-v2/` · `docs/05-producto/demo/intro-fraudlens.mp4` y `docs/05-producto/demo/intro/` (escenas, script y README) · `docs/05-producto/analisis-mercado-ia-y-costo-de-tokens.md` · `docs/05-producto/identidad/fuentes/` (IBM Plex Sans, licencia OFL) · esta bitácora
 - Modificados: logos en `docs/05-producto/identidad/logo/` y su script y README · `docs/05-producto/identidad/paleta.md` · `docs/05-producto/identidad/propuesta-canva.md` · `docs/05-producto/README.md` · `bitacora/README.md` · `registro/historial-aportes.md` · `docs/00-proyecto/declaracion-uso-ia.md`

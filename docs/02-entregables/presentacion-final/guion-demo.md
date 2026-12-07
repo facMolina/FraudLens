@@ -3,6 +3,7 @@
 | | |
 |---|---|
 | **Estado** | 🟡 **Borrador** — faltan los valores calibrados (⬜). No usar en vivo hasta completarlos y ensayar |
+| **Actualización** | ⚠️ FM decidió **no hacer demo en vivo** en el Final: va el [video de demo v2](../../05-producto/demo/demo-v2/README.md) *(FM, 2026-12-07)*. Este guion queda como respaldo |
 | **Presenta** | Guerrero Rojas, Francisco Daniel (FGR) *(FGR, 2026-12-07)* |
 | **Duración** | ≈ 90 s en total *(FGR, 2026-12-07)* |
 | **Orden** | 1° billetera virtual (fintech) → 2° tienda en Tiendanube (comercio chico) *(FGR, 2026-12-07)* |

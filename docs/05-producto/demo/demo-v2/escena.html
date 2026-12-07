@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Plex;src:url('../../identidad/fuentes/IBMPlexSans-Regular.ttf');font-weight:400}
+@font-face{font-family:Plex;src:url('../../identidad/fuentes/IBMPlexSans-Medium.ttf');font-weight:500}
+@font-face{font-family:Plex;src:url('../../identidad/fuentes/IBMPlexSans-SemiBold.ttf');font-weight:600}
+@font-face{font-family:Plex;src:url('../../identidad/fuentes/IBMPlexSans-Bold.ttf');font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#0D0D10;font-family:Plex,sans-serif;color:#0D0D10}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.grad{background:radial-gradient(120% 120% at 85% 0%,#8B3DF0 0%,#5B21B6 45%,#2E0F5F 100%)}
+.dk{background:radial-gradient(90% 90% at 80% 20%,#2a1350 0%,#0D0D10 60%)}
+.soft{background:radial-gradient(70% 90% at 78% 50%,#EDE4FB 0%,#F6F2FC 45%,#FAFAFA 100%)}
+/* columna de texto */
+.col{position:absolute;left:140px;top:0;bottom:0;width:640px}
+.brand{position:absolute;top:96px;display:flex;align-items:center;gap:16px;font-weight:700;font-size:40px;letter-spacing:-.02em;color:#0D0D10}
+.brand img{height:40px}
+.chip{display:inline-block;padding:10px 22px;border-radius:999px;background:#EDE4FB;color:#6B21A8;font-weight:600;font-size:24px;letter-spacing:.06em;text-transform:uppercase}
+.tb{position:absolute;top:330px;width:640px;opacity:0}
+.tb h1{font-size:84px;line-height:1.04;letter-spacing:-.03em;font-weight:700;margin-top:30px}
+.tb p{font-size:38px;line-height:1.3;color:#475569;margin-top:28px;font-weight:500}
+.foot{position:absolute;left:140px;bottom:54px;font-size:22px;color:#8A8597;font-weight:500}
+/* telefono */
+.phone{position:absolute;left:1180px;top:60px;width:500px;height:960px;border-radius:64px;background:#0D0D10;padding:16px;box-shadow:0 40px 90px rgba(46,15,95,.35)}
+.scr{position:relative;width:100%;height:100%;border-radius:50px;background:#F7F7F8;overflow:hidden;padding:70px 34px 30px}
+.notch{position:absolute;top:18px;left:50%;transform:translateX(-50%);width:120px;height:32px;border-radius:20px;background:#0D0D10}
+.sb{position:absolute;top:22px;left:44px;right:44px;display:flex;justify-content:space-between;font-size:20px;font-weight:600}
+.lbl{font-size:20px;color:#64748B;font-weight:500;margin:22px 0 8px}
+.fld{border:2px solid #CBD5E1;border-radius:14px;padding:16px 18px;font-size:28px;font-weight:500;background:#fff;min-height:64px}
+.fld.on{border-color:#0F766E}
+.seg{display:flex;gap:10px;flex-wrap:wrap}
+.seg span{padding:10px 18px;border-radius:999px;border:2px solid #CBD5E1;font-size:22px;font-weight:500;background:#fff}
+.seg span.on{border-color:#0F766E;background:#CCFBF1;color:#115E59}
+.btn{margin-top:34px;border-radius:999px;background:#0F766E;color:#fff;text-align:center;font-size:28px;font-weight:600;padding:20px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;font-weight:600;font-size:22px;white-space:nowrap}
+.ok{background:#DCFCE7;color:#15803D}.bad{background:#FEE2E2;color:#B91C1C}.rev{background:#FEF3C7;color:#92400E}
+.why{display:inline-block;padding:10px 16px;border-radius:12px;background:#CCFBF1;color:#115E59;font-size:22px;font-weight:500;margin:0 8px 10px 0}
+/* ventana */
+.win{position:absolute;left:860px;top:150px;width:960px;height:780px;border-radius:22px;background:#fff;box-shadow:0 40px 90px rgba(46,15,95,.28);overflow:hidden}
+.bar{height:52px;background:#F1F0F4;display:flex;align-items:center;gap:10px;padding:0 22px}
+.bar i{width:14px;height:14px;border-radius:50%;background:#D4D0DC;display:block}
+.bar b{margin-left:18px;font-size:20px;font-weight:500;color:#64748B}
+.prod{border-radius:16px;height:200px;display:grid;place-items:center;font-weight:600;color:#fff;font-size:22px}
+.mono{font-family:'IBM Plex Mono',Plex,monospace}
+.trow{display:grid;grid-template-columns:1.05fr 1.4fr 1fr .6fr 1fr;align-items:center;padding:16px 22px;border-bottom:1px solid #EEE;font-size:21px;font-weight:500}
+.cursor{position:absolute;width:40px;height:40px;opacity:0;z-index:20;pointer-events:none}
+.ripple{position:absolute;width:70px;height:70px;border-radius:50%;border:4px solid #9333EA;opacity:0;z-index:19}
+</style></head><body>
+
+<!-- 0 apertura -->
+<section class="sc dk" id="s0">
+  <img id="o_logo" src="../../identidad/logo/logo-completo-modo-oscuro.png" style="position:absolute;left:50%;top:360px;width:720px;transform:translateX(-50%);opacity:0">
+  <div id="o_t" style="position:absolute;left:0;right:0;top:620px;text-align:center;color:#fff;font-size:56px;font-weight:600;letter-spacing:-.02em;opacity:0">Una API para todos tus canales</div>
+  <div id="o_s" style="position:absolute;left:0;right:0;top:710px;text-align:center;color:#E9D5FF;font-size:30px;font-weight:500;opacity:0">Demo del MVP</div>
+</section>
+
+<!-- 1 billetera -->
+<section class="sc soft" id="sW">
+  <div class="col">
+    <div class="brand"><img src="../../identidad/logo/isotipo-modo-claro.png">FraudLens</div>
+    <div class="tb" id="w_t1"><span class="chip">Canal 1 · Billetera virtual</span><h1>Un pago fuera de patrón</h1><p>Mucho dinero, comercio nuevo, otro país.</p></div>
+    <div class="tb" id="w_t2"><span class="chip">Canal 1 · Billetera virtual</span><h1>Frenado antes de debitar</h1><p>Y el cliente entiende por qué.</p></div>
+  </div>
+  <div class="phone" id="w_ph"><div class="scr">
+    <div class="notch"></div><div class="sb"><span>9:24</span><span>● ● ●</span></div>
+    <div id="w_form">
+      <div style="font-size:34px;font-weight:700;margin-top:10px">Pagar</div>
+      <div style="font-size:20px;color:#64748B;margin-top:6px">Disponible: $ 1.000.000 · Tarjeta de Argentina</div>
+      <div class="lbl">Comercio</div><div class="fld" id="w_f1"></div>
+      <div class="lbl">Monto</div><div class="fld" id="w_f2"></div>
+      <div class="lbl">País del comercio</div>
+      <div class="seg"><span>Argentina</span><span>Chile</span><span>España</span><span id="w_ng">Nigeria</span></div>
+      <div class="btn" id="w_btn">Continuar</div>
+    </div>
+    <div id="w_val" style="position:absolute;inset:0;display:grid;place-items:center;opacity:0">
+      <div style="text-align:center"><div id="w_spin" style="width:84px;height:84px;margin:0 auto;border-radius:50%;border:8px solid #CCFBF1;border-top-color:#0F766E"></div>
+      <div style="margin-top:28px;font-size:28px;font-weight:600">Verificando el pago…</div></div>
+    </div>
+    <div id="w_res" style="position:absolute;inset:0;padding:70px 34px 30px;opacity:0">
+      <div style="font-size:30px;font-weight:700;margin-top:10px">Resultado del pago</div>
+      <div style="margin-top:26px;border-radius:18px;background:#FEE2E2;color:#991B1B;padding:22px;font-size:27px;font-weight:700;display:flex;gap:14px;align-items:center"><span style="width:40px;height:40px;border-radius:50%;background:#DC2626;color:#fff;display:grid;place-items:center;font-size:24px">✕</span>Frenamos este pago por seguridad</div>
+      <div style="margin-top:22px;border-radius:18px;background:#EEF0F3;padding:20px 22px;font-size:23px;line-height:1.7">
+        <div style="display:flex;justify-content:space-between"><span style="color:#64748B">Comercio</span><b>Global Gift Cards</b></div>
+        <div style="display:flex;justify-content:space-between"><span style="color:#64748B">Monto</span><b>$ 850.000</b></div>
+        <div style="display:flex;justify-content:space-between"><span style="color:#64748B">País</span><b>Nigeria</b></div>
+      </div>
+      <div class="lbl" style="font-size:22px;color:#0D0D10;font-weight:600">Lo que nos llamó la atención</div>
+      <div><span class="why" id="w_k1">Monto fuera de lo habitual</span><span class="why" id="w_k2">Comercio poco habitual para vos</span><span class="why" id="w_k3">El país no coincide con el de tu tarjeta</span></div>
+      <div id="w_nd" style="margin-top:20px;font-size:24px;font-weight:700">No se descontó dinero de tu cuenta.</div>
+    </div>
+  </div></div>
+  <div class="foot">Pantallas recreadas a partir del MVP · datos de prueba</div>
+</section>
+
+<!-- 2 tienda -->
+<section class="sc soft" id="sS">
+  <div class="col">
+    <div class="brand"><img src="../../identidad/logo/isotipo-modo-claro.png">FraudLens</div>
+    <div class="tb" id="s_t1"><span class="chip">Canal 2 · Tienda online</span><h1>Una compra de alto monto</h1><p>Desde EE.UU., con tarjeta argentina.</p></div>
+    <div class="tb" id="s_t2"><span class="chip">Canal 2 · Tienda online</span><h1>Frenada antes de cobrar</h1><p>Los motivos quedan para el equipo antifraude.</p></div>
+  </div>
+  <div class="win" id="s_win">
+    <div class="bar"><i></i><i></i><i></i><b>NubeShop · tienda de demostración</b></div>
+    <div style="display:flex;height:728px">
+      <div style="flex:1;padding:30px">
+        <div style="font-size:34px;font-weight:700;margin-bottom:22px">NubeShop</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+          <div><div class="prod" style="background:linear-gradient(135deg,#94A3B8,#64748B)">Remera</div><div style="font-size:20px;margin-top:8px;font-weight:500">$ 18.500</div></div>
+          <div><div class="prod" style="background:linear-gradient(135deg,#A8A29E,#78716C)">Gorra</div><div style="font-size:20px;margin-top:8px;font-weight:500">$ 12.900</div></div>
+          <div><div class="prod" style="background:linear-gradient(135deg,#475569,#1E293B);outline:4px solid #9333EA" id="s_nb">Notebook 14"</div><div style="font-size:20px;margin-top:8px;font-weight:600">$ 890.000</div></div>
+          <div><div class="prod" style="background:linear-gradient(135deg,#57534E,#292524)">Auriculares</div><div style="font-size:20px;margin-top:8px;font-weight:500">$ 189.000</div></div>
+        </div>
+      </div>
+      <div style="width:380px;background:#FAFAFA;border-left:1px solid #EEE;padding:30px">
+        <div style="font-size:26px;font-weight:700">Tu carrito</div>
+        <div style="margin-top:20px;display:flex;justify-content:space-between;font-size:22px;font-weight:500"><span>Notebook Ultrabook 14"</span></div>
+        <div style="font-size:20px;color:#64748B;margin-top:4px">1 unidad</div>
+        <div style="margin-top:26px;font-size:20px;color:#64748B">Envío a</div><div style="font-size:22px;font-weight:500">Estados Unidos</div>
+        <div style="margin-top:14px;font-size:20px;color:#64748B">Tarjeta</div><div style="font-size:22px;font-weight:500">Emitida en Argentina</div>
+        <div style="margin-top:34px;border-top:1px solid #E2E8F0;padding-top:20px;display:flex;justify-content:space-between;font-size:28px;font-weight:700"><span>Total</span><span>$ 890.000</span></div>
+        <div id="s_btn" style="margin-top:30px;border-radius:12px;background:#1E293B;color:#fff;text-align:center;font-size:24px;font-weight:600;padding:20px">Confirmar compra</div>
+      </div>
+    </div>
+    <div id="s_dim" style="position:absolute;inset:52px 0 0 0;background:rgba(13,13,16,.45);opacity:0"></div>
+    <div id="s_modal" style="position:absolute;left:50%;top:300px;width:540px;transform:translateX(-50%);background:#fff;border-radius:18px;padding:34px;box-shadow:0 30px 70px rgba(0,0,0,.3);opacity:0">
+      <div style="font-size:32px;font-weight:700">No pudimos confirmar tu compra</div>
+      <div style="font-size:22px;color:#475569;margin-top:12px">Si necesitás ayuda, contactanos.</div>
+      <div style="margin-top:26px;text-align:right"><span style="display:inline-block;border-radius:10px;background:#1E293B;color:#fff;font-size:22px;font-weight:600;padding:12px 24px">Entendido</span></div>
+    </div>
+  </div>
+  <div class="foot">Pantallas recreadas a partir del MVP · datos de prueba</div>
+</section>
+
+<!-- 3 panel -->
+<section class="sc soft" id="sP">
+  <div class="col">
+    <div class="brand"><img src="../../identidad/logo/isotipo-modo-claro.png">FraudLens</div>
+    <div class="tb" id="p_t1"><span class="chip">Panel FraudLens</span><h1>Un solo panel para todos los canales</h1><p>Cada evaluación queda registrada.</p></div>
+    <div class="tb" id="p_t2"><span class="chip">Panel FraudLens</span><h1>Cada decisión, explicada</h1><p>Puntaje, motivos y señales.</p></div>
+  </div>
+  <div class="win" id="p_win">
+    <div class="bar"><i></i><i></i><i></i><b>FraudLens · Historial de evaluaciones</b></div>
+    <div style="padding:26px 0 0">
+      <div style="padding:0 22px 18px;font-size:30px;font-weight:700">Historial de evaluaciones</div>
+      <div class="trow" style="color:#64748B;font-size:19px;font-weight:600;background:#FAFAFA"><span>Canal</span><span>Comercio</span><span>Monto</span><span>Riesgo</span><span>Decisión</span></div>
+      <div id="p_new" style="overflow:hidden;height:0">
+        <div class="trow" id="p_r1" style="background:#F5EEFE"><span><span class="pill" style="background:#9333EA;color:#fff">E-commerce</span></span><span>NubeShop Demo</span><span>$ 890.000</span><span class="mono">0,85</span><span><span class="pill bad">● Rechazada</span></span></div>
+        <div class="trow" id="p_r2" style="background:#F5EEFE"><span><span class="pill" style="background:#6B21A8;color:#fff">Billetera</span></span><span>Global Gift Cards</span><span>$ 850.000</span><span class="mono">0,85</span><span><span class="pill bad">● Rechazada</span></span></div>
+      </div>
+      <div class="trow"><span style="color:#64748B">E-commerce</span><span>NubeShop Demo</span><span>$ 12.900</span><span class="mono">0,10</span><span><span class="pill ok">✓ Aprobada</span></span></div>
+      <div class="trow"><span style="color:#64748B">E-commerce</span><span>NubeShop Demo</span><span>$ 18.500</span><span class="mono">0,05</span><span><span class="pill ok">✓ Aprobada</span></span></div>
+      <div class="trow"><span style="color:#64748B">Billetera</span><span>Supermercado Ejemplo</span><span>$ 2.500</span><span class="mono">0,20</span><span><span class="pill ok">✓ Aprobada</span></span></div>
+      <div class="trow"><span style="color:#64748B">Billetera</span><span>Farmacia del Barrio</span><span>$ 7.500</span><span class="mono">0,15</span><span><span class="pill ok">✓ Aprobada</span></span></div>
+      <div class="trow"><span style="color:#64748B">Billetera</span><span>Crypto Exchange Global</span><span>$ 850.000</span><span class="mono">0,92</span><span><span class="pill bad">● Rechazada</span></span></div>
+    </div>
+    <div id="p_dim" style="position:absolute;inset:52px 0 0 0;background:rgba(13,13,16,.35);opacity:0"></div>
+    <div id="p_dr" style="position:absolute;top:52px;right:0;bottom:0;width:620px;background:#fff;box-shadow:-20px 0 50px rgba(0,0,0,.18);padding:34px 38px;transform:translateX(640px)">
+      <div style="font-size:19px;color:#64748B;font-weight:600;letter-spacing:.06em">DETALLE DE LA EVALUACIÓN</div>
+      <div style="margin-top:14px;display:flex;gap:14px;align-items:center"><span class="pill bad" style="font-size:26px">● Rechazada</span><span style="font-size:24px;font-weight:600">NubeShop Demo · $ 890.000</span></div>
+      <div style="margin-top:30px;font-size:22px;color:#64748B;font-weight:500">Puntaje de riesgo</div>
+      <div style="display:flex;align-items:baseline;gap:10px"><span class="mono" id="p_sc" style="font-size:72px;font-weight:700">0,00</span><span style="font-size:26px;color:#64748B">/ 1</span></div>
+      <div style="position:relative;height:14px;border-radius:7px;background:#F1F5F9;margin-top:8px"><div id="p_bar" style="position:absolute;left:0;top:0;bottom:0;width:0;border-radius:7px;background:#DC2626"></div></div>
+      <div style="margin-top:30px;font-size:22px;color:#64748B;font-weight:500">Motivos</div>
+      <div style="font-size:23px;line-height:1.4;margin-top:8px;font-weight:500">
+        <div id="p_m1" style="margin-top:8px">• Monto muy superior a sus compras habituales ($ 12.900 y $ 18.500)</div>
+        <div id="p_m2" style="margin-top:8px">• Compra desde EE.UU. con una tarjeta de Argentina</div>
+        <div id="p_m3" style="margin-top:8px">• El historial sólo tiene compras chicas en este comercio</div>
+      </div>
+      <div style="margin-top:26px;font-size:22px;color:#64748B;font-weight:500">Señales</div>
+      <div style="margin-top:10px"><span class="pill" id="p_g1" style="background:#F1F5F9;color:#334155;margin-right:8px">Monto inusual</span><span class="pill" id="p_g2" style="background:#F1F5F9;color:#334155">País de la tarjeta distinto</span></div>
+    </div>
+  </div>
+  <div class="foot">Pantallas recreadas a partir del MVP · datos de prueba</div>
+</section>
+
+<!-- 4 cierre -->
+<section class="sc dk" id="s4">
+  <img id="c_logo" src="../../identidad/logo/logo-completo-modo-oscuro.png" style="position:absolute;left:50%;top:300px;width:760px;transform:translateX(-50%);opacity:0">
+  <div id="c_t" style="position:absolute;left:0;right:0;top:580px;text-align:center;color:#fff;font-size:66px;font-weight:700;letter-spacing:-.02em;opacity:0">Frená el fraude antes de que ocurra.</div>
+  <div id="c_p" style="position:absolute;left:0;right:0;top:720px;display:flex;justify-content:center;gap:22px;opacity:0">
+    <span style="padding:14px 30px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:30px;font-weight:600">Decisión en segundos</span>
+    <span style="padding:14px 30px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:30px;font-weight:600">Motivos explicables</span>
+    <span style="padding:14px 30px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;font-size:30px;font-weight:600">Historial auditable</span>
+  </div>
+</section>
+
+<svg class="cursor" id="cur" viewBox="0 0 24 24"><path d="M3 2l7 19 2.5-7.5L20 11z" fill="#0D0D10" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+<div class="ripple" id="rip"></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=x=>Math.max(0,Math.min(1,x));
+const p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+// Tiempos editables: T se puede reemplazar desde render.js (versión narrada)
+window.T=window.T||{s0:0,W:3.5,W2:9.6,S:16.5,S2:22.6,P:28.5,P2:34.5,C:41.5,END:46};
+const F=.5;
+function win(t,a,b){return Math.min(p(t,a-F/2,a+F/2),1-p(t,b-F/2,b+F/2));}
+function rise(el,t,a,d=.6,dist=40){const k=eo(p(t,a,a+d));el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dist}px)`;}
+function title(el,t,a,b){const k=eo(p(t,a,a+.6))*(1-p(t,b-.35,b));el.style.opacity=k;el.style.transform=`translateY(${(1-eo(p(t,a,a+.6)))*40 - p(t,b-.35,b)*20}px)`;}
+function type(el,txt,t,a,d){const n=Math.round(txt.length*p(t,a,a+d));el.textContent=txt.slice(0,n);}
+function cursor(t,pts){ // pts: [[t,x,y],...] ; visible entre el primero y el último
+  const c=$('cur'); if(t<pts[0][0]||t>pts[pts.length-1][0]){c.style.opacity=0;return;}
+  let i=0;while(i<pts.length-2&&t>pts[i+1][0])i++;
+  const [ta,xa,ya]=pts[i],[tb,xb,yb]=pts[i+1];const k=eio(p(t,ta,tb));
+  c.style.opacity=Math.min(p(t,pts[0][0],pts[0][0]+.25),1-p(t,pts[pts.length-1][0]-.25,pts[pts.length-1][0]));
+  c.style.left=(xa+(xb-xa)*k)+'px';c.style.top=(ya+(yb-ya)*k)+'px';}
+function ripple(t,a,x,y){const r=$('rip');const k=p(t,a,a+.5);r.style.left=(x-35)+'px';r.style.top=(y-35)+'px';r.style.opacity=k>0&&k<1?1-k:0;r.style.transform=`scale(${.4+k})`;}
+function render(t){
+  const T=window.T;
+  $('s0').style.opacity=1-p(t,T.W-F/2,T.W+F/2);
+  $('sW').style.opacity=win(t,T.W,T.S);
+  $('sS').style.opacity=win(t,T.S,T.P);
+  $('sP').style.opacity=win(t,T.P,T.C);
+  $('s4').style.opacity=p(t,T.C-F/2,T.C+F/2);
+  // apertura
+  const lk=eo(p(t,.2,1.0));$('o_logo').style.opacity=lk;$('o_logo').style.transform=`translateX(-50%) scale(${.9+.1*lk})`;
+  rise($('o_t'),t,.9,.6,30);rise($('o_s'),t,1.4,.6,20);
+  // billetera
+  const W=T.W,W2=T.W2;
+  const ph=eo(p(t,W+.1,W+.9));$('w_ph').style.transform=`translateY(${(1-ph)*80}px)`;$('w_ph').style.opacity=ph;
+  title($('w_t1'),t,W+.4,W2);title($('w_t2'),t,W2,T.S+.3);
+  type($('w_f1'),'Global Gift Cards',t,W+1.4,1.2);
+  type($('w_f2'),'$ 850.000',t,W+2.9,.9);
+  $('w_f1').className='fld'+(t>W+1.3&&t<W+2.8?' on':'');$('w_f2').className='fld'+(t>W+2.8&&t<W+4.2?' on':'');
+  $('w_ng').className=t>W+4.4?'on':'';
+  // click Continuar en W2+.2  (botón ~ x 1430, y 860)
+  const bx=1430,by=862;
+  const press=t>W2+.25&&t<W2+.5; $('w_btn').style.transform=press?'scale(.97)':'none';
+  const v=p(t,W2+.5,W2+.8)*(1-p(t,W2+1.9,W2+2.2)); $('w_val').style.opacity=v; $('w_form').style.opacity=1-p(t,W2+.5,W2+.8);
+  $('w_spin').style.transform=`rotate(${t*540}deg)`;
+  $('w_res').style.opacity=p(t,W2+2.0,W2+2.4);
+  [['w_k1',W2+2.9],['w_k2',W2+3.3],['w_k3',W2+3.7]].forEach(([id,a])=>rise($(id),t,a,.4,12));
+  rise($('w_nd'),t,W2+4.3,.5,10);
+  // tienda
+  const S=T.S,S2=T.S2;
+  const sw=eo(p(t,S+.1,S+.9));$('s_win').style.transform=`translateY(${(1-sw)*80}px)`;
+  title($('s_t1'),t,S+.4,S2);title($('s_t2'),t,S2,T.P+.3);
+  $('s_nb').style.outlineColor=`rgba(147,51,234,${p(t,S+1.6,S+2.0)})`;
+  const sbx=1645,sby=730;
+  const sv=t>S2+.5&&t<S2+1.7; $('s_btn').textContent=sv?'Verificando…':'Confirmar compra';
+  $('s_btn').style.transform=(t>S2+.25&&t<S2+.5)?'scale(.97)':'none';
+  $('s_dim').style.opacity=p(t,S2+1.7,S2+2.0);
+  const mk=eo(p(t,S2+1.8,S2+2.3));$('s_modal').style.opacity=mk;$('s_modal').style.transform=`translateX(-50%) translateY(${(1-mk)*30}px)`;
+  // panel
+  const P=T.P,P2=T.P2;
+  const pw=eo(p(t,P+.1,P+.9));$('p_win').style.transform=`translateY(${(1-pw)*80}px)`;
+  title($('p_t1'),t,P+.4,P2);title($('p_t2'),t,P2,T.C+.3);
+  const rowH=69; $('p_new').style.height=(rowH*eo(p(t,P+1.6,P+2.2))+rowH*eo(p(t,P+2.6,P+3.2)))+'px';
+  // abre detalle de la fila 1 en P2+.3
+  const dr=eo(p(t,P2+.5,P2+1.1)); $('p_dr').style.transform=`translateX(${(1-dr)*640}px)`; $('p_dim').style.opacity=.9*dr;
+  const sc=.85*eo(p(t,P2+1.2,P2+2.2)); $('p_sc').textContent=sc.toFixed(2).replace('.',','); $('p_bar').style.width=(sc*100)+'%';
+  [['p_m1',P2+2.0],['p_m2',P2+2.6],['p_m3',P2+3.2],['p_g1',P2+3.9],['p_g2',P2+4.2]].forEach(([id,a])=>rise($(id),t,a,.45,12));
+  // cursor (coordenadas de pantalla)
+  if(t<T.S) cursor(t,[[W2-1.0,1600,980],[W2+.2,bx,by],[W2+.6,bx,by]]);
+  else if(t<T.P) cursor(t,[[S2-1.0,1500,1000],[S2+.2,sbx,sby],[S2+.6,sbx,sby]]);
+  else cursor(t,[[P2-1.0,1500,1000],[P2+.2,1300,325],[P2+.6,1300,325]]);
+  ripple(t,W2+.25,bx,by); if(t>T.S-.1) ripple(t,S2+.25,sbx,sby); if(t>T.P-.1) ripple(t,P2+.25,1300,325);
+  // cierre
+  const C=T.C; const ck=eo(p(t,C+.2,C+1.0));$('c_logo').style.opacity=ck;$('c_logo').style.transform=`translateX(-50%) scale(${.9+.1*ck})`;
+  rise($('c_t'),t,C+.9,.6,30); rise($('c_p'),t,C+1.6,.6,20);
+}
+window.render=render; render(0);
+</script>
+</body></html>
