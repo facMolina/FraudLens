@@ -215,10 +215,30 @@ de cada sprint, 5 minutos, dos personas por equipo**, contando *¿qué hicieron 
 tuvieron y cómo podemos ayudarlos? ¿qué van a hacer en el próximo sprint?*. En Scrum la facilita el
 **Product Owner**.
 
-### Retrospectiva / Sprint Retrospective ✅ *(Clase 1 y Clase 09)*
+### Retrospectiva / Sprint Retrospective ✅ *(Clase 1, Clase 09 y Clase 12)*
 Reunión de fin de sprint donde el equipo revisa **cómo trabajó** (no qué construyó) y define mejoras.
 Al cierre del cuatrimestre hay una **Big Retro**. Reglas de la cátedra (*Clase 09*): **el facilitador
 no es siempre el mismo** y **se documenta en el Trello**.
+
+Definición del Taller de Retrospectivas (*Clase 12*): *"Es una reunión especial en la cual un equipo
+decide hacer una pausa para reflexionar sobre el trabajo realizado, ver qué lecciones pueden
+capitalizar y decidir cómo aplicar lo que aprendieron en el futuro cercano."*
+
+### Los 5 pasos de la retro ✅ *(Clase 12)*
+1. **Armar el escenario** (objetivo, dar tiempo a "llegar"). 2. **Recolectar datos** ("acordarse" de lo
+sucedido). 3. **Indagar** (por qué pasó, mirar el bosque y no el árbol). 4. **Decidir qué hacer**
+(**1 o 2 temas**, con planes concretos). 5. **Cerrar** (próximos pasos, agradecer, feedback al
+facilitador).
+
+### Premisa de la retro ✅ *(Clase 12)*
+*"Independientemente de lo que descubramos, entendemos y creemos realmente que cada uno hizo el mejor
+trabajo que pudo, dado lo que sabía en el momento, sus habilidades y conocimientos, los recursos
+disponibles y la situación correspondiente."*
+
+### Retrospectiva Clásica · Start / Stop / Continue ✅ *(Clase 12)*
+Dos formatos de retro. **Clásica:** habla de resultados y desempeño del sprint — *¿qué salió bien? ¿qué
+salió mal? ¿qué podemos mejorar?* **Start / Stop / Continue:** habla de hábitos del equipo — qué
+empezar a hacer, qué dejar de hacer y qué mantener.
 
 ### Daily / Weekly ✅ *(Clase 1, mencionadas)*
 Reuniones de seguimiento basadas en lineamientos ágiles.

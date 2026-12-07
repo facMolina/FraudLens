@@ -28,5 +28,6 @@ es la evidencia de que el trabajo fue sostenido y no de la última semana.
 | 2026-09-02 | [Reformulación del problema ("¿Cómo podríamos nosotros...?")](2026-09-02-reformulacion-problema.md) | FGR |
 | 2026-09-09 | [Puesta al día: una semana después](2026-09-09-puesta-al-dia.md) | FM |
 | 2026-11-25 | [Demos de integración para la presentación del MVP](2026-11-25-demos-billetera-tiendanube.md) | FGR |
+| 2026-12-07 | [Carga de las clases que faltaban, desde el Drive de la cátedra](2026-12-07-carga-clases-desde-drive.md) | FM |
 
 Plantilla: [`_plantilla-sesion.md`](_plantilla-sesion.md)

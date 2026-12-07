@@ -5,7 +5,7 @@ Responde a la tarjeta [Armar la plantilla de Retrospectiva y el registro de faci
 
 ## Qué dice la cátedra y qué no
 
-**Fuente:** [Clase 09](../01-clases/clase-09-agile-scrum-kanban.md) (sección "NOSOTROS") y [glosario](../00-proyecto/glosario.md#retrospectiva--sprint-retrospective--clase-1-y-clase-09).
+**Fuente:** [Clase 09](../01-clases/clase-09-agile-scrum-kanban.md) (sección "NOSOTROS") y [glosario](../00-proyecto/glosario.md#retrospectiva--sprint-retrospective--clase-1-clase-09-y-clase-12).
 
 | Regla | Fuente |
 |---|---|
@@ -19,6 +19,14 @@ Responde a la tarjeta [Armar la plantilla de Retrospectiva y el registro de faci
 > [`docs/01-clases/material/`](../01-clases/material/README.md), así que **esta plantilla no incorpora
 > nada del taller**. **Lo que explique el docente reemplaza lo que dice acá.** Después de la clase,
 > cargar el deck y revisar el formato y los bloques de abajo.
+
+> 📚 **Actualización (2026-12-07, FM con Claude Code):** el deck del Taller de Retrospectivas ya está
+> cargado como [Clase 12](../01-clases/clase-12-taller-retrospectivas.md). Trae los **5 pasos** de una
+> retro, la **premisa**, y dos formatos (**Clásica** y **Start / Stop / Continue**). **Esta plantilla
+> todavía no se ajustó** a ese material; lo que hay que revisar está en la
+> [sección 3 de la clase](../01-clases/clase-12-taller-retrospectivas.md#3-aplicación-a-fraudlens). En
+> particular, el taller dice **1 o 2 temas** y esta plantilla propone *"máximo 3 acciones"*: gana lo
+> del docente, pero el cambio lo aprueba el equipo.
 
 > 📌 **Origen del contenido.** Solo las 3 reglas de la tabla de arriba vienen de la cátedra. **El resto
 > (bloques de la plantilla, tiempos, escritura en silencio, máximo 3 acciones, la rotación sin

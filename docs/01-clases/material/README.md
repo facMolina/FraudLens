@@ -15,6 +15,7 @@ Acá se guarda el **material crudo** de cada clase, tal como lo dio el docente, 
 | [`clase-07-business-model-canvas.md`](clase-07-business-model-canvas.md) | 07 — Roadmap · Modelo de negocio · BMC | `007_-_Clase_08_SIPI_Business_Model_Canvas.md` ⚠️ el nombre trae dos numeraciones distintas (007 / Clase_08), ver P-20 |
 | [`clase-09-agile-scrum-kanban.md`](clase-09-agile-scrum-kanban.md) | 09 — Agile · Scrum · Kanban *(23/9)* | `Clase_09_SIPI_AgileScrumKanban.md` |
 | [`clase-10-user-story-mapping-backlog.md`](clase-10-user-story-mapping-backlog.md) | 10 — User Story Mapping · Backlog · User Flow · Historias de Usuario *(30/9)* | `010_-_Clase_09_SIPI_User_Story_Mapping_y_Backlog.md` ⚠️ el nombre dice `010` y `Clase_09` a la vez, ver P-20 |
+| [`clase-12-taller-retrospectivas.md`](clase-12-taller-retrospectivas.md) | 12 — Taller de Retrospectivas *(fecha a confirmar)* | `012 - SIPI_Taller Retrospectivas.pdf` — texto extraído con el conector de Google Drive, no con CloudConvert |
 
 ---
 

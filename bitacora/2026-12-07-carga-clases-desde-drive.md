@@ -1,0 +1,53 @@
+# 2026-12-07 — Carga de las clases que faltaban, desde el Drive de la cátedra
+
+| | |
+|---|---|
+| **Tipo** | Carga de material de clase, con asistencia de Claude Code |
+| **Duración** | ⬜ |
+| **Participantes** | Facundo Molina (FM) |
+
+## Qué se hizo
+
+- FM pidió revisar cuántas clases había en el repo para que **nada de lo teórico quede fuera del scope**. Había 9 (01–07, 09 y 10).
+- FM compartió la carpeta del Drive de la cátedra ("Clases Miércoles Noche", 001 a 017). Como los PDFs eran muy pesados para CloudConvert, **Claude Code los leyó con el conector de Google Drive**.
+- **Inventario de lo que faltaba:**
+
+| Carpeta | Contenido | Estado |
+|---|---|---|
+| 008 - Examen Oral | Vacía | — |
+| 011 | *Taller Madera de Líder* (PDF, 81 MB) | ❌ **Sin texto extraíble** (PDF de imágenes) |
+| 012 | *Taller de Retrospectivas* + *Gauntlet Loop Prompt* | ✅ Cargada como [Clase 12](../docs/01-clases/clase-12-taller-retrospectivas.md) |
+| 013 | *Taller de Diseño UX/UI* | ⬜ Pendiente de carga |
+| 014 | *Del código a la conversación* (pitch) + kit + ejemplo | ⬜ Pendiente de carga |
+| 015 | *Workshop: Del Código al Producto* (marketing y video) | ⬜ Pendiente de carga |
+| 016 - Examen Oral 2 | Vacía | — |
+| 017 | Un link de YouTube (habilidades blandas) | ⬜ Pendiente: es un video |
+
+- **Lo que faltaba en carpetas ya cargadas:** en la 002, un instructivo *Cumplimiento Normativo con un plugin de Claude*; en la 005, dos links a videos de pitch y un póster de *Storytelling con Datos*. ⬜ Pendientes de carga.
+- **Se cargó la Clase 12** (Taller de Retrospectivas): material crudo, nota con "Aplicación a FraudLens", glosario e índices. FM eligió cargar **de a una, con revisión**.
+
+## Qué se definió
+
+| Pregunta | Respuesta de FM |
+|---|---|
+| Cómo se cargan las clases | **De a una, con revisión** (alternativas descartadas: todas juntas · solo el material crudo) |
+
+## Qué quedó pendiente
+
+| Tarea | Responsable | Para cuándo |
+|---|---|---|
+| Revisar la Clase 12 | FM | ⬜ |
+| Cargar las clases 13, 14, 15 y 17 y los extras de 002 y 005 | FM con Claude Code | ⬜ |
+| Conseguir otra forma de leer la Clase 11 (capturas o resumen) | FM | ⬜ |
+| Confirmar las fechas de las clases 11 a 17 | Equipo | ⬜ |
+| Decidir si se ajusta la plantilla de retro al taller (1 o 2 temas vs. "máximo 3 acciones") | Equipo | ⬜ |
+
+## Dudas que surgieron
+
+- En la Clase 12 no llegaron las respuestas a "¿quiénes participan?" y "¿quién facilita?" (eran imágenes).
+- El deck de la Clase 12 lo firma el **Ing. Juan Carlos Montero**, no el docente titular.
+
+## Archivos tocados
+
+- Nuevos: `docs/01-clases/clase-12-taller-retrospectivas.md` · `docs/01-clases/material/clase-12-taller-retrospectivas.md` · esta bitácora
+- Modificados: `docs/01-clases/README.md` · `docs/01-clases/material/README.md` · `docs/00-proyecto/glosario.md` · `docs/04-metodologia/retrospectivas.md` · `bitacora/README.md` · `registro/historial-aportes.md` · `docs/00-proyecto/declaracion-uso-ia.md`
