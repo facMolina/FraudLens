@@ -40,6 +40,10 @@
 | Video de demo de 40 s (decisión) | **Re-editarlo más simple** (FM): menos texto por pantalla, más lento, pocos momentos clave con un título grande cada uno |
 | Pantallas del video de demo v2 | **Recrearlas en HTML** con IBM Plex Sans (FM), con pie "Pantallas recreadas a partir del MVP · datos de prueba" |
 | Versión del video de demo v2 | Se hicieron dos, con música suave y narrada. **Va la de música** (FM) y se guardan las dos en el repo → [`demo-v2/`](../docs/05-producto/demo/demo-v2/README.md) |
+| Estructura de la v2 | **Aprobada por FM**: 12 slides, ≈ 8 min. Portada · intro (video) · para quién · cómo lo armamos · cómo validamos · por qué elegirnos · demo (video) · arquitectura · cuidado de los datos · IA · post-MVP y negocio · cierre con QR |
+| Reparto de la v2 | **Como el 2° Parcial** (FM): ML 1 y 3 · FM 4 a 6 · FGR 7 a 9 · MDV 10 y 11. En la slide 12, **ML dice el pitch en inglés** y **MDV la parte del QR** |
+| Validación con experto | Son **las dos entrevistas del 16/9** al analista de fraude y al analista de producto (FM): van en la slide "Cómo validamos" |
+| Formato de la v2 | HTML propio, con el que después se arma el archivo autocontenido para abrir sin internet y el PDF. El tipo Slides de claude.ai no exporta a HTML |
 
 ## Qué quedó pendiente
 
@@ -49,7 +53,7 @@
 | Registrar de qué sitio salió la música de la intro y su licencia | FM | antes del 9/12 |
 | Revisar y mergear el PR #24 del MVP (pantalla `/demo` del QR) y probar la URL de producción desde un celular con datos móviles | Equipo | antes del 9/12 |
 | Plan B del QR si falla internet en el aula | ⬜ | antes del 9/12 |
-| Armar la v2 de la presentación | FM con Claude Code | antes del 9/12 |
+| Armar la v2 de la presentación → borrador publicado para que FM valide el contenido | FM con Claude Code | antes del 9/12 |
 
 ## Dudas que surgieron
 
