@@ -17,6 +17,7 @@ pueden ser hipótesis o borradores; cada uno indica su estado.
 | [`user-story-map.md`](user-story-map.md) | User Story Mapping del MVP: objetivo, recorrido del analista y línea de R1 — **propuesta de FM, sin validar** | — | 🟡 Borrador (FM) |
 | [`alcance-mvp-moscow.md`](alcance-mvp-moscow.md) | Qué queda fuera del MVP (lista unificada) y borrador de MoSCoW — **borrador, sin decidir** | — | 🟡 Borrador (FM) |
 | [`analisis-mercado-ia-y-costo-de-tokens.md`](analisis-mercado-ia-y-costo-de-tokens.md) | Análisis de mercado: cómo integrar modelos de IA más potentes cuidando el costo de tokens (Sift, Stripe, Mastercard, AWS, Microsoft, Anthropic, OpenAI, FrugalGPT) y 4 opciones para FraudLens | — | 🟡 Análisis, sin decisión |
+| [`demo/intro/`](demo/intro/README.md) | Intro narrada del Final (video de 39,6 s), con sus escenas y cómo regenerarla | Final 9/12 | ✅ Aprobada por FM |
 | [`wireframes.md`](wireframes.md) | Wireframes low-fi desktop en Figma, basados en el prototipo — **borrador de MDV, sin revisar** | — | 🟡 En curso (2 de 9) |
 | [`prototipo.md`](prototipo.md) | Prototipo de FGR: qué hay, qué falta y honestidad académica | — | 🟡 Sin documentar del todo |
 | [`mvp.md`](mvp.md) | Repositorio, arquitectura declarada y verificación pública de la base MVP de ML | — | 🟡 Base técnica disponible; alcance funcional aún no verificado |

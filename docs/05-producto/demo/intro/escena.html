@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Plex;src:url('../../identidad/fuentes/IBMPlexSans-Regular.ttf');font-weight:400}
+@font-face{font-family:Plex;src:url('../../identidad/fuentes/IBMPlexSans-Medium.ttf');font-weight:500}
+@font-face{font-family:Plex;src:url('../../identidad/fuentes/IBMPlexSans-SemiBold.ttf');font-weight:600}
+@font-face{font-family:Plex;src:url('../../identidad/fuentes/IBMPlexSans-Bold.ttf');font-weight:700}
+:root{--brand:#9333EA;--brand2:#A855F7;--deep:#6B21A8;--dark:#0D0D10;--light:#FAFAFA;--ink:#0D0D10;--muted:#475569;--ok:#15803D;--warn:#C2410C;--crit:#DC2626;--critL:#B91C1C}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#0D0D10;font-family:Plex,sans-serif}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.grad{background:radial-gradient(120% 120% at 85% 0%,#8B3DF0 0%,#5B21B6 45%,#2E0F5F 100%)}
+.lightbg{background:#FAFAFA}
+.darkbg{background:radial-gradient(90% 90% at 80% 20%,#2a1350 0%,#0D0D10 60%)}
+.h{position:absolute;left:140px;font-weight:700;letter-spacing:-.025em;line-height:1.06}
+.w{display:inline-block;opacity:0;transform:translateY(30px)}
+.card{position:absolute;display:flex;align-items:center;gap:22px;padding:26px 34px;border-radius:22px;background:#fff;box-shadow:0 24px 60px rgba(13,13,16,.28);font-size:34px;color:#0D0D10;white-space:nowrap}
+.card b{font-weight:700}.card .m{color:#475569;font-weight:500}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 18px;border-radius:999px;font-weight:600;font-size:28px}
+.okp{background:#DCFCE7;color:#15803D}.badp{background:#FEE2E2;color:#B91C1C}.warnp{background:#FFEDD5;color:#C2410C}
+.rule{position:absolute;left:1000px;width:760px;display:flex;justify-content:space-between;align-items:center;padding:24px 30px;border-radius:18px;background:#fff;border:2px solid #E2E8F0;font-size:32px;color:#0D0D10;font-weight:500}
+.stat{position:absolute;top:400px;width:740px;height:470px;border-radius:28px;background:rgba(255,255,255,.04);border:2px solid rgba(168,85,247,.35);padding:48px 52px;color:#F4F2F8}
+.stat .n{font-size:190px;font-weight:700;letter-spacing:-.04em;line-height:1;color:#C084FC}
+.stat p{font-size:38px;line-height:1.25;margin-top:26px;font-weight:500}
+.foot{position:absolute;left:140px;bottom:70px;font-size:26px;color:#A8A3B3;font-weight:500}
+.chip{display:inline-block;padding:10px 22px;border-radius:999px;border:2px solid #E2E8F0;font-size:28px;color:#334155;font-weight:500;margin:10px 10px 0 0;opacity:0}
+</style></head><body>
+
+<!-- 1 gancho -->
+<section class="sc grad" id="s1">
+  <div class="h" style="top:300px;font-size:92px;color:#fff;width:880px">
+    <span class="w">En</span> <span class="w">un</span> <span class="w">mundo</span> <span class="w">que</span> <span class="w">no</span> <span class="w">espera</span> <span class="w">a</span> <span class="w">nadie,</span><br>
+    <span class="w" style="color:#E9D5FF">un</span> <span class="w" style="color:#E9D5FF">pago</span> <span class="w" style="color:#E9D5FF">se</span> <span class="w" style="color:#E9D5FF">aprueba</span> <span class="w" style="color:#E9D5FF">en</span> <span class="w" style="color:#E9D5FF">segundos.</span>
+  </div>
+  <div class="card" id="c1" style="left:1120px;top:250px"><b>$ 18.500</b><span class="m">Supermercado</span><span class="pill okp">✓ Aprobada</span></div>
+  <div class="card" id="c2" style="left:1120px;top:420px"><b>$ 7.500</b><span class="m">Café</span><span class="pill okp">✓ Aprobada</span></div>
+  <div class="card" id="c3" style="left:1120px;top:590px"><b>$ 32.000</b><span class="m">Farmacia</span><span class="pill okp">✓ Aprobada</span></div>
+  <div class="card" id="c4" style="left:1120px;top:760px;outline:4px solid #DC2626"><b>$ 850.000</b><span class="m">Comercio nuevo</span><span class="pill okp" id="c4p">✓ Aprobada</span></div>
+  <div class="h" id="s1b" style="top:760px;font-size:54px;color:#FECACA;opacity:0">● Y en esos segundos, también pasa el fraude.</div>
+</section>
+
+<!-- 2 reglas -->
+<section class="sc lightbg" id="s2">
+  <div class="h" style="top:300px;font-size:84px;color:#0D0D10;width:760px">Reglas fijas:<br><span style="color:#9333EA">ven lo conocido,<br>no lo nuevo.</span></div>
+  <div class="rule" style="top:250px" id="r1"><span>Monto mayor al límite</span><span class="pill okp">✓ cubierta</span></div>
+  <div class="rule" style="top:390px" id="r2"><span>País bloqueado</span><span class="pill okp">✓ cubierta</span></div>
+  <div class="rule" style="top:530px" id="r3"><span>Muchos intentos seguidos</span><span class="pill okp">✓ cubierta</span></div>
+  <div class="rule" style="top:670px;border-style:dashed;border-color:#C2410C" id="r4"><span>Patrón nuevo de fraude</span><span class="pill warnp">◆ sin regla</span></div>
+  <div class="card" id="tk" style="top:820px;left:1000px;font-size:30px;padding:18px 28px"><span class="pill warnp">◆</span><b>Transacción con un patrón nuevo</b><span class="m">pasa sin control →</span></div>
+</section>
+
+<!-- 3 datos -->
+<section class="sc darkbg" id="s3">
+  <div class="h" id="s3h" style="top:170px;font-size:64px;color:#fff;width:1640px">Le preguntamos a usuarios de billeteras y bancos</div>
+  <div class="stat" id="st1" style="left:140px"><div class="n" id="n1">0%</div><p>dice que lo peor es que le aprueben una operación que no hizo</p></div>
+  <div class="stat" id="st2" style="left:1040px"><div class="n" id="n2">0%</div><p>no recibió una explicación clara cuando le rechazaron o le cobraron algo</p></div>
+</section>
+
+<!-- 4 solucion -->
+<section class="sc grad" id="s4">
+  <div class="h" id="s4h" style="top:120px;font-size:76px;color:#fff;width:1640px">FraudLens complementa tu antifraude</div>
+  <div class="card" id="f1" style="left:140px;top:470px;flex-direction:column;align-items:flex-start;gap:8px;font-size:30px"><span class="m">Transacción</span><b style="font-size:44px">$ 850.000</b><span class="m">Comercio nuevo · tarjeta de otro país</span></div>
+  <div id="core" style="position:absolute;left:820px;top:430px;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;opacity:0">
+    <img src="../../identidad/logo/isotipo-monocromo-blanco.png" style="width:150px">
+    <div id="ring" style="position:absolute;inset:-18px;border-radius:50%;border:5px solid #E9D5FF;opacity:0"></div>
+  </div>
+  <div id="ia" style="position:absolute;left:760px;top:760px;width:400px;text-align:center;color:#E9D5FF;font-size:30px;font-weight:600;opacity:0">Inteligencia artificial</div>
+  <div class="card" id="f2" style="left:1240px;top:400px;flex-direction:column;align-items:flex-start;gap:6px;white-space:normal;width:560px">
+    <span class="pill badp" style="font-size:32px">● Rechazada</span>
+    <span class="m" style="font-size:28px;margin-top:8px">Motivos</span>
+    <div><span class="chip" id="k1">Monto inusual</span><span class="chip" id="k2">Comercio inusual</span><span class="chip" id="k3">País de la tarjeta distinto</span></div>
+  </div>
+  <div id="ar1" style="position:absolute;left:715px;top:540px;font-size:90px;color:#fff;opacity:0">→</div>
+  <div id="ar2" style="position:absolute;left:1130px;top:540px;font-size:90px;color:#fff;opacity:0">→</div>
+</section>
+
+<!-- 5 cierre -->
+<section class="sc darkbg" id="s5">
+  <img id="logo" src="../../identidad/logo/logo-completo-modo-oscuro.png" style="position:absolute;left:50%;top:330px;width:900px;transform:translateX(-50%);opacity:0">
+  <div id="tag" style="position:absolute;left:0;right:0;top:690px;text-align:center;font-size:72px;font-weight:700;color:#fff;letter-spacing:-.02em;opacity:0">Frená el fraude antes de que ocurra.</div>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x)=>Math.max(0,Math.min(1,x));
+const p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const eb=x=>{const c=1.70158,c3=c+1;return 1+c3*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+// tiempos de escena (s), alineados a las pausas de la voz
+const S=[[0,8.8],[8.8,12.4],[12.4,26.8],[26.8,34.4],[34.4,40]];
+const FADE=.45;
+function vis(t,i){const[a,b]=S[i];return Math.min(p(t,a-FADE/2,a+FADE/2), i===S.length-1?1:1-p(t,b-FADE/2,b+FADE/2));}
+function rise(el,t,a,d=.6,dist=40){const k=eo(p(t,a,a+d));el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dist}px)`;}
+function slideX(el,t,a,d=.6,dist=120){const k=eo(p(t,a,a+d));el.style.opacity=k;el.style.transform=`translateX(${(1-k)*dist}px)`;}
+function render(t){
+  ['s1','s2','s3','s4','s5'].forEach((id,i)=>{$(id).style.opacity=vis(t,i)});
+  // 1
+  document.querySelectorAll('#s1 .w').forEach((w,i)=>rise(w,t,.25+i*.2,.5,30));
+  [['c1',1.0],['c2',2.0],['c3',3.0],['c4',5.4]].forEach(([id,a])=>slideX($(id),t,a,.6,160));
+  const flag=p(t,7.0,7.4); const c4p=$('c4p');
+  if(flag>0){c4p.className='pill badp';c4p.textContent='● Era fraude';} else {c4p.className='pill okp';c4p.textContent='✓ Aprobada';}
+  $('c4').style.outlineColor=`rgba(220,38,38,${flag})`;
+  rise($('s1b'),t,7.2,.6,30); $('s1b').style.top='940px';
+  // 2
+  [['r1',9.0],['r2',9.3],['r3',9.6],['r4',10.0]].forEach(([id,a])=>slideX($(id),t,a,.5,100));
+  const tk=$('tk'); const k1=eo(p(t,10.4,11.0)); const k2=p(t,11.3,12.2); tk.style.opacity=p(t,10.4,10.7)*(1-k2); tk.style.transform=`translateX(${-200*(1-k1)+300*k2*k2}px)`; $('r4').style.boxShadow=`0 0 0 ${8*p(t,10.8,11.2)}px rgba(194,65,12,.15)`;
+  // 3
+  rise($('s3h'),t,12.6,.6,30);
+  rise($('st1'),t,15.2,.6,50); rise($('st2'),t,22.4,.6,50);
+  $('n1').textContent=Math.round(68*eo(p(t,15.4,17.0)))+'%';
+  $('n2').textContent=Math.round(75*eo(p(t,22.6,24.2)))+'%';
+  // 4
+  rise($('s4h'),t,27.0,.6,30);
+  slideX($('f1'),t,27.4,.6,-140);
+  $('ar1').style.opacity=p(t,28.6,29.0);
+  const ck=eb(p(t,29.0,29.7)); $('core').style.opacity=p(t,29.0,29.3); $('core').style.transform=`scale(${.6+.4*ck})`;
+  const r=((t-29.3)%1.1+1.1)%1.1/1.1; $('ring').style.opacity=t>29.3&&t<32.8?(1-r)*.8:0; $('ring').style.transform=`scale(${1+r*.35})`;
+  $('ia').style.opacity=p(t,29.5,29.9);
+  $('ar2').style.opacity=p(t,31.0,31.4);
+  slideX($('f2'),t,31.2,.6,140);
+  [['k1',32.2],['k2',32.6],['k3',33.0]].forEach(([id,a])=>rise($(id),t,a,.4,14));
+  // 5
+  const lk=eo(p(t,34.6,35.4)); $('logo').style.opacity=lk; $('logo').style.transform=`translateX(-50%) scale(${.88+.12*lk})`;
+  rise($('tag'),t,35.9,.7,30);
+}
+window.render=render; render(0);
+</script>
+</body></html>
