@@ -34,12 +34,16 @@ una extrapolación práctica para usar el ícono sobre fondos de color o fotogra
 mismo criterio que ya usa el wordmark en blanco sobre fondo oscuro. Se marca acá para que quede
 claro qué viene del deck y qué es agregado.
 
-## ⚠️ Tipografía: sustitución declarada
+## Tipografía del wordmark: IBM Plex Sans Bold *(desde el 2026-12-07)*
 
-El pptx usa **Arimo Bold** para el wordmark. Arimo no está instalada en este entorno, así que los
-PNG usan **Liberation Sans Bold** — es la fuente métricamente compatible con Arial que también usa
-Arimo como base, por lo que el ancho y la proporción de "FraudLens" son equivalentes. Si alguien
-regenera estos assets con Arimo instalada, el resultado visual es el mismo.
+**FM decidió el 2026-12-07 que todo FraudLens usa IBM Plex Sans**, logo incluido
+([`paleta.md`](../paleta.md#tipografía)). Los PNG se regeneraron ese día con **IBM Plex Sans Bold**,
+con el mismo script y la misma geometría del isotipo. El archivo de la fuente está en
+[`../fuentes/`](../fuentes/) (licencia SIL Open Font License, en `OFL-IBM-Plex.txt`).
+
+> 📜 **Historial.** Hasta esa fecha el wordmark seguía al pptx de Canva, que usa **Arimo Bold**; como
+> Arimo no estaba instalada, los PNG se habían generado con **Liberation Sans Bold**, que es
+> métricamente compatible.
 
 ## Archivos
 
@@ -53,7 +57,7 @@ regenera estos assets con Arimo instalada, el resultado visual es el mismo.
 | `favicon.png` | Ícono cuadrado con fondo (`#17171B`, borde `#7E22CE`), replica el mockup de "Favicon / ícono de app" del slide 14 |
 
 Todos en PNG con fondo transparente (excepto `favicon.png`, que ya lleva su fondo), en alta
-resolución (isotipos e ícono de app a 1024×1024 y 512×512; el logo completo a 1471×370).
+resolución (isotipos e ícono de app a 1024×1024 y 512×512; el logo completo a 1429×370 desde que el wordmark pasó a IBM Plex Sans Bold).
 
 ## Script
 

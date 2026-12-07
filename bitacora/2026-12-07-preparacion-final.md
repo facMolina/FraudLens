@@ -21,7 +21,8 @@
 | Reparto | **Como en el 2° Parcial** |
 | QR | Una **pantalla nueva para celular** en la app, con datos ficticios, para mostrar el producto |
 | Plataforma de la v2 | La que no limite animaciones ni profesionalismo; FM valida el contenido |
-| Tipografía | **IBM Plex Sans** (+ IBM Plex Mono para IDs) en **todo**. Quedó registrado en [`paleta.md`](../docs/05-producto/identidad/paleta.md#tipografía) |
+| Logo | **Rehacerlo con IBM Plex Sans Bold** → hecho: se regeneraron los PNG con el script original y la misma geometría |
+| Tipografía | **IBM Plex Sans** (+ IBM Plex Mono para IDs) en **todo**, app del MVP incluida. Quedó registrado en [`paleta.md`](../docs/05-producto/identidad/paleta.md#tipografía) |
 | Video de demo de 40 s | **A re-evaluar**: tiene mucha información, cuesta leerlo y comentarlo encima. Falta decidir qué se hace |
 | Intro | Guion aprobado por FM. Tiene que ser un **video con música y una voz más profesional**, más rápido y con animaciones al estilo del video de demo |
 
@@ -42,5 +43,5 @@
 
 ## Archivos tocados
 
-- Nuevos: `docs/05-producto/analisis-mercado-ia-y-costo-de-tokens.md` · esta bitácora
-- Modificados: `docs/05-producto/identidad/paleta.md` · `docs/05-producto/identidad/propuesta-canva.md` · `docs/05-producto/README.md` · `bitacora/README.md` · `registro/historial-aportes.md` · `docs/00-proyecto/declaracion-uso-ia.md`
+- Nuevos: `docs/05-producto/analisis-mercado-ia-y-costo-de-tokens.md` · `docs/05-producto/identidad/fuentes/` (IBM Plex Sans, licencia OFL) · esta bitácora
+- Modificados: logos en `docs/05-producto/identidad/logo/` y su script y README · `docs/05-producto/identidad/paleta.md` · `docs/05-producto/identidad/propuesta-canva.md` · `docs/05-producto/README.md` · `bitacora/README.md` · `registro/historial-aportes.md` · `docs/00-proyecto/declaracion-uso-ia.md`

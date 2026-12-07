@@ -4,8 +4,8 @@ exacta extraida del pptx (Propuesta_de_Identidad_Visual_-_FraudLens.pptx, slide 
 
 Grilla 3x3 en viewBox 100x100: columnas/filas en 22, 50, 78.
 Dot regular r=8. Anomalia (columna 78, fila 22) r=12.
-Fuente: Arimo Bold en el deck -> se usa Liberation Sans Bold (metric-compatible)
-porque Arimo no esta instalada en este entorno.
+Fuente del wordmark: IBM Plex Sans Bold (tipografia oficial, decision de FM del 2026-12-07).
+Antes era Arimo Bold (deck) / Liberation Sans Bold (sustituto). El TTF esta en ../fuentes/.
 """
 import os
 from PIL import Image, ImageDraw, ImageFont
@@ -27,7 +27,7 @@ PALETTES = {
 }
 BLANCO = "#FFFFFF"
 
-FONT_BOLD = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+FONT_BOLD = os.path.join(OUT_DIR, "..", "fuentes", "IBMPlexSans-Bold.ttf")
 
 
 def draw_isotipo(size_px, color_regular, color_anomalia, margin_frac=0.06):

@@ -88,7 +88,8 @@ es crítica, la paleta funciona. Si no, no.
 y producto). Antes estaba sin decidir entre Inter e IBM Plex Sans.
 
 > ⚠️ **Dónde todavía no se usa** *(a la fecha de la decisión)*: la app del MVP usa **DM Sans**, el deck
-> del 2° Parcial usó **Inter**, y el Canva del Final no respetó esta tipografía (FM). El wordmark del
-> logo es **Arimo Bold** ([`logo/README.md`](logo/README.md)), que es parte del logo.
+> del 2° Parcial usó **Inter**, y el Canva del Final no respetó esta tipografía (FM). El **logo** ya se
+> regeneró con IBM Plex Sans Bold el mismo día ([`logo/README.md`](logo/README.md)). Los archivos de la
+> fuente están en [`fuentes/`](fuentes/).
 
 **Verificar en el archivo real** —no en una lámina generada— que `0/O` y `1/l/I` se distinguen.
