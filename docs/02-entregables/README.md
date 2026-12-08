@@ -16,7 +16,7 @@
 | 🚨 **Entrega documentación final** | **miércoles 18/11** | 🔲 | Presentación Story Telling |
 | **RECUPERATORIO / FINAL ADELANTADO** | miércoles 25/11 | 🔲 | Sólo se recupera **una** de las dos instancias |
 | **Simulacro The Pitch** + entrega documentación final | miércoles 2/12 | 🔲 | |
-| **FINAL REGULAR** | miércoles 9/12 | 🟡 | Presentación: [deck en Canva](https://canva.link/uquesoyl0g5wknc) *(FGR, 2026-12-07)* · Demo de integración: [guion](presentacion-final/guion-demo.md) |
+| **FINAL REGULAR** | miércoles 9/12 | 🟡 | **Presentación v2:** [HTML sin internet, speech y fuente](presentacion-final/README.md) *(FM con Claude Code, 2026-12-08)* · Versión anterior: [deck en Canva](https://canva.link/uquesoyl0g5wknc) *(FGR, 2026-12-07)* · Sin demo en vivo: [guion de respaldo](presentacion-final/guion-demo.md) |
 
 Estados: 🔲 pendiente · 🟡 en curso · ✅ entregada · ⚠️ con observaciones
 

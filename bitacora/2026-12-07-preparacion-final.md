@@ -44,6 +44,7 @@
 | Reparto de la v2 | **Como el 2° Parcial** (FM): ML 1 y 3 · FM 4 a 6 · FGR 7 a 9 · MDV 10 y 11. En la slide 12, **ML dice el pitch en inglés** y **MDV la parte del QR** |
 | Validación con experto | Son **las dos entrevistas del 16/9** al analista de fraude y al analista de producto (FM): van en la slide "Cómo validamos" |
 | Formato de la v2 | HTML propio, con el que después se arma el archivo autocontenido para abrir sin internet y el PDF. El tipo Slides de claude.ai no exporta a HTML |
+| Entrega de la v2 | FM pidió el HTML sin internet y el speech, **sin PDF**, y que se suba todo al repo (2026-12-08) → [`presentacion-final/`](../docs/02-entregables/presentacion-final/README.md) |
 
 ## Qué quedó pendiente
 
@@ -53,7 +54,8 @@
 | Registrar de qué sitio salió la música de la intro y su licencia | FM | antes del 9/12 |
 | Revisar y mergear el PR #24 del MVP (pantalla `/demo` del QR) y probar la URL de producción desde un celular con datos móviles | Equipo | antes del 9/12 |
 | Plan B del QR si falla internet en el aula | ⬜ | antes del 9/12 |
-| Armar la v2 de la presentación → borrador publicado para que FM valide el contenido | FM con Claude Code | antes del 9/12 |
+| Revisar cada uno su parte del speech y ensayar la v2 ([`guion.md`](../docs/02-entregables/presentacion-final/guion.md)) | Equipo | antes del 9/12 |
+| Verificar la configuración de cifrado del cluster de MongoDB Atlas del MVP (slide 9) | ⬜ | antes del 9/12 |
 
 ## Dudas que surgieron
 
@@ -62,5 +64,5 @@
 
 ## Archivos tocados
 
-- Nuevos: `docs/05-producto/demo/demo-fraudlens-musica.mp4`, `demo-fraudlens-narrado.mp4` y `demo-v2/` · `docs/05-producto/demo/intro-fraudlens.mp4` y `docs/05-producto/demo/intro/` (escenas, script y README) · `docs/05-producto/analisis-mercado-ia-y-costo-de-tokens.md` · `docs/05-producto/identidad/fuentes/` (IBM Plex Sans, licencia OFL) · esta bitácora
-- Modificados: logos en `docs/05-producto/identidad/logo/` y su script y README · `docs/05-producto/identidad/paleta.md` · `docs/05-producto/identidad/propuesta-canva.md` · `docs/05-producto/README.md` · `bitacora/README.md` · `registro/historial-aportes.md` · `docs/00-proyecto/declaracion-uso-ia.md`
+- Nuevos: `docs/02-entregables/presentacion-final/` (HTML sin internet, `guion.md`, `README.md` y `fuente/`) · `docs/05-producto/identidad/fuentes/IBMPlexMono-*.woff2` · `docs/05-producto/demo/demo-fraudlens-musica.mp4`, `demo-fraudlens-narrado.mp4` y `demo-v2/` · `docs/05-producto/demo/intro-fraudlens.mp4` y `docs/05-producto/demo/intro/` (escenas, script y README) · `docs/05-producto/analisis-mercado-ia-y-costo-de-tokens.md` · `docs/05-producto/identidad/fuentes/` (IBM Plex Sans, licencia OFL) · esta bitácora
+- Modificados: `docs/02-entregables/README.md` · `docs/02-entregables/presentacion-final/guion-demo.md` · logos en `docs/05-producto/identidad/logo/` y su script y README · `docs/05-producto/identidad/paleta.md` · `docs/05-producto/identidad/propuesta-canva.md` · `docs/05-producto/README.md` · `bitacora/README.md` · `registro/historial-aportes.md` · `docs/00-proyecto/declaracion-uso-ia.md`

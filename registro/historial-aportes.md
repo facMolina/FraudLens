@@ -125,6 +125,7 @@ Tipos de aporte: `Documentación` · `Clase` · `Research` · `Producto` · `Dis
 | 2026-12-07 | FM | Entrega | Revisión de la presentación del Final contra las preguntas del docente y **análisis de mercado** de cómo integrar modelos de IA más potentes cuidando el costo de tokens (Sift, Stripe, Mastercard, AWS, Microsoft, Anthropic, OpenAI, FrugalGPT), con asistencia de Claude Code | [Análisis](../docs/05-producto/analisis-mercado-ia-y-costo-de-tokens.md) · [Bitácora](../bitacora/2026-12-07-preparacion-final.md) |
 | 2026-12-07 | FM | Entrega | **Intro narrada del Final** (39,6 s): voz generada con ElevenLabs y música elegidas por FM; animación y edición con Claude Code en IBM Plex Sans. Aprobada por FM. Pantalla `/demo` del QR en el repo del MVP ([PR #24](https://github.com/mateolewinzon/fraudlens/pull/24), pendiente de revisión), en otra sesión de Claude Code | [Intro](../docs/05-producto/demo/intro/README.md) · [Bitácora](../bitacora/2026-12-07-preparacion-final.md) |
 | 2026-12-07 | FM | Entrega | **Video de demo v2**: pantallas recreadas en HTML con IBM Plex Sans, menos texto y más lento. Dos versiones: con música suave (la elegida) y narrada con voz generada por FM en ElevenLabs. Animación y edición con Claude Code | [Demo v2](../docs/05-producto/demo/demo-v2/README.md) |
+| 2026-12-08 | FM | Entrega | **Presentación v2 del Final**: 12 slides en HTML con IBM Plex Sans, intro y demo en video, QR a la pantalla `/demo`, speech de cada integrante y archivo único para abrir sin internet. Estructura, reparto y parte en inglés definidos por FM; diseño, redacción y armado con Claude Code | [Presentación](../docs/02-entregables/presentacion-final/README.md) |
 
 ---
 
@@ -137,7 +138,7 @@ Tipos de aporte: `Documentación` · `Clase` · `Research` · `Producto` · `Dis
 | Diaz Valdez, Mateo (MDV) | 11 | 2026-10-28 |
 | Guerrero Rojas, Francisco Daniel (FGR) | 12 | 2026-11-25 |
 | Lewinzon, Mateo (ML) | 4 | 2026-09-16 |
-| Molina, Facundo Roman (FM) | 59 | 2026-12-07 |
+| Molina, Facundo Roman (FM) | 60 | 2026-12-08 |
 
 > ⚠️ Faltan cargar los aportes previos de **MDV**, y las fechas exactas de los aportes marcados
 > como *(previo)*.
