@@ -45,6 +45,7 @@
 | Validación con experto | Son **las dos entrevistas del 16/9** al analista de fraude y al analista de producto (FM): van en la slide "Cómo validamos" |
 | Formato de la v2 | HTML propio, con el que después se arma el archivo autocontenido para abrir sin internet y el PDF. El tipo Slides de claude.ai no exporta a HTML |
 | Entrega de la v2 | FM pidió el HTML sin internet y el speech, **sin PDF**, y que se suba todo al repo (2026-12-08) → [`presentacion-final/`](../docs/02-entregables/presentacion-final/README.md) |
+| Video de demo en la entrega | **Va el narrado** (FM, 2026-12-08): el HTML de entrega lleva los dos videos narrados. FGR ya no comenta encima: presenta las slides 8 y 9 |
 
 ## Qué quedó pendiente
 
