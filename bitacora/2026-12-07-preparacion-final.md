@@ -54,7 +54,8 @@
 | Registrar de qué sitio salió la música de la intro y su licencia | FM | antes del 9/12 |
 | Revisar y mergear el PR #24 del MVP (pantalla `/demo` del QR) y probar la URL de producción desde un celular con datos móviles | Equipo | antes del 9/12 |
 | Plan B del QR si falla internet en el aula | ⬜ | antes del 9/12 |
-| Revisar cada uno su parte del speech y ensayar la v2 ([`guion.md`](../docs/02-entregables/presentacion-final/guion.md)) | Equipo | antes del 9/12 |
+| **Validar la presentación v2 entre los 4** en la reunión del 2026-12-08: contenido y speech de cada uno ([`guion.md`](../docs/02-entregables/presentacion-final/guion.md)). Tarjeta: https://trello.com/c/CNmqPSc5 (👀 En revisión) | Equipo | 2026-12-08 |
+| Ensayar la v2 completa en menos de 8 minutos | Equipo | antes del 9/12 |
 | Verificar la configuración de cifrado del cluster de MongoDB Atlas del MVP (slide 9) | ⬜ | antes del 9/12 |
 
 ## Dudas que surgieron
