@@ -8,10 +8,9 @@
 |---|---|---|
 | ML · Mateo Lewinzon | 1, 3 y el pitch en inglés de la 12 | ≈ 1:15 |
 | FM · Facundo Molina | 4, 5 y 6 | ≈ 2:15 |
-| FGR · Francisco Guerrero Rojas | 8 y 9 | ≈ 1:20 |
+| FGR · Francisco Guerrero Rojas | 7 (comenta el video), 8 y 9 | ≈ 2:05 |
 | MDV · Mateo Diaz Valdez | 10, 11 y el QR de la 12 | ≈ 1:50 |
 | — | 2 (video de la intro, nadie habla) | 0:40 |
-| — | 7 (video de demo narrado, nadie habla) | 0:44 |
 
 **Total ≈ 8:05**
 
@@ -47,9 +46,9 @@
 
 **Si preguntan:** la explicabilidad sola es tendencia de la industria en 2026 (lo vimos en el Océano Azul); lo libre es ser complemento. Sigue siendo una hipótesis a validar con clientes.
 
-## 7. Demo (video narrado)
+## 7. Demo (video)
 
-**Video de demo narrado · 0:44** — Nadie habla: corre solo, con voz y música. Al terminar pasa FGR.
+**FGR · 0:46, comentando encima** — [Billetera] Una billetera virtual consulta a FraudLens antes de cada pago. Llega uno de 850 mil pesos, en un comercio nuevo y desde otro país: lo frena antes de debitar y el cliente ve por qué. [Tienda] La misma API en una tienda online: una compra de alto monto desde Estados Unidos con tarjeta argentina se frena antes de cobrar; el comprador ve un mensaje neutro. [Panel] Y del lado de FraudLens, todo llega a un solo panel, con el puntaje, los motivos y las señales de cada decisión.
 
 **Si preguntan:** las pantallas del video están recreadas a partir del MVP con datos de prueba; los valores salen de evaluaciones reales contra la API. La app real se puede probar con el QR del final.
 

@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **Versión elegida** | [`demo-fraudlens-narrado.mp4`](../demo-fraudlens-narrado.mp4) · 43,5 s · narrado. **Va en la presentación del Final** *(FM, 2026-12-08: cambia lo decidido el 2026-12-07)* |
-| **Versión alternativa** | [`demo-fraudlens-musica.mp4`](../demo-fraudlens-musica.mp4) · 46 s · con música suave, para comentarlo en vivo. Fue la elegida el 2026-12-07 *(FM)* |
+| **Versión elegida** | [`demo-fraudlens-musica.mp4`](../demo-fraudlens-musica.mp4) · 46 s · con música suave, para comentarlo en vivo *(FM, 2026-12-07)* |
+| **Versión alternativa** | [`demo-fraudlens-narrado.mp4`](../demo-fraudlens-narrado.mp4) · 43,5 s · narrado. Se guarda por si se cambia de idea *(FM, 2026-12-07)* |
 | **Reemplaza a** | El [video de 40 s](../fraudlens-demo-40s.mp4) de FGR, que tenía mucha información para leerla o comentarla encima *(FM, 2026-12-07)*. El original se conserva |
 | **Pantallas** | **Recreadas en HTML** con IBM Plex Sans, a partir de las del video de FGR *(decisión de FM, 2026-12-07)*. No son capturas de la app real: el video lo aclara en el pie |
 | **Datos** | Montos, comercios, países, puntaje (0,85) y motivos salen del video de FGR, que corría contra la API real. Las filas viejas del historial son de relleno para que la tabla no quede vacía *(FM aprobó dejarlas, 2026-12-07)* |

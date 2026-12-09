@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Para presentar** | [`FraudLens-Final-9-12.html`](FraudLens-Final-9-12.html): un solo archivo que **se abre sin internet**. Trae adentro la fuente, los logos y los dos videos, **los dos narrados** *(FM, 2026-12-08)* |
+| **Para presentar** | [`FraudLens-Final-9-12.html`](FraudLens-Final-9-12.html): un solo archivo que **se abre sin internet**. Trae adentro la fuente, los logos y los dos videos |
 | **Speech** | [`guion.md`](guion.md): qué dice cada uno, con tiempos y respuestas preparadas. Es el mismo texto que las notas del orador (tecla **N**) |
 | **Versión online** | [Artifact de claude.ai](https://claude.ai/artifact/VGxNUpdNYNef3kpWnNUqRX) (privado: hay que compartirlo para que lo vea el resto del equipo) |
 | **Estado** | 🟡 **En revisión**: FM pidió subirlo (2026-12-08). Falta la **validación de los 4 en la reunión del 2026-12-08**, que cada uno revise su parte del speech y el ensayo |
@@ -29,7 +29,7 @@
 | 4 | Aplicamos la teoría en cada etapa | FM | 0:50 |
 | 5 | Validamos con quienes viven el problema | FM | 0:40 |
 | 6 | Por qué elegir FraudLens | FM | 0:45 |
-| 7 | Demo en video narrado ([fuente](../../05-producto/demo/demo-v2/README.md)) | — | 0:44 |
+| 7 | Demo en video ([fuente](../../05-producto/demo/demo-v2/README.md)), comentada | FGR | 0:46 |
 | 8 | Cómo está construido | FGR | 0:40 |
 | 9 | Cuidamos los datos desde el diseño | FGR | 0:40 |
 | 10 | La IA, en el equipo y en el producto | MDV | 0:50 |
@@ -56,7 +56,7 @@ Lo marcó Claude al entregar el borrador. Son afirmaciones que se le dicen al do
 ## Cómo editarla
 
 1. Editá [`fuente/index.html`](fuente/index.html). Cada slide es una `<section>`, y el speech va en su atributo `data-notes`.
-2. Para verla mientras la editás, abrí `fuente/index.html` en el navegador: toma los videos de `docs/05-producto/demo/` (intro y demo narrada) y la fuente de Google Fonts.
+2. Para verla mientras la editás, abrí `fuente/index.html` en el navegador: toma los videos de `docs/05-producto/demo/` y la fuente de Google Fonts.
 3. Regenerá el archivo sin internet desde la raíz del repo:
 
    ```bash
