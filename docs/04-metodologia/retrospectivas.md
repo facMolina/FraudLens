@@ -97,7 +97,7 @@ la completa con lo que se dijo y la mueve a ✅ Hecho. También va una línea en
 
 Sirven para que la charla parta de cosas concretas. **Qué salió bien o mal lo dice el equipo.**
 
-- 1° Parcial (16/9): **nota 9 para los 4** *(informado por FM)*.
+- 1° Parcial (16/9): **rendido** *(informado por FM)*.
 - Research: entrevistas a Perfil A y B hechas; encuesta del Perfil C con **28 respuestas**.
 - Datos: se decidieron **3 datasets** ([0006](../03-decisiones/0006-tres-datasets-para-el-modelo.md)).
 - Clases 9 y 10 cargadas; se recortó el alcance del MVP ([0005](../03-decisiones/0005-recorte-alcance-mvp.md)).

@@ -357,7 +357,7 @@ Contenido mínimo:
 
 💡 Para probar CA-02/CA-03 sin depender del modelo ni gastar cuota de Groq: un **mock** del
 endpoint de FraudLens en los tests de la billetera que devuelva `APPROVED`, `REJECTED` y `503` a
-pedido. La [colección de Postman](../../../fraudlens-MVP/postman/FraudLens.postman_collection.json)
+pedido. La colección de Postman (`postman/FraudLens.postman_collection.json`, en el [repo del MVP](https://github.com/mateolewinzon/fraudlens))
 del MVP sirve de referencia para los formatos *(ruta relativa válida sólo si ambos repos están
 clonados lado a lado)*.
 

@@ -5,7 +5,7 @@
 | **Para presentar** | [`FraudLens-Final-9-12.html`](FraudLens-Final-9-12.html): un solo archivo que **se abre sin internet**. Trae adentro la fuente, los logos y los dos videos |
 | **Speech** | [`guion.md`](guion.md): qué dice cada uno, con tiempos y respuestas preparadas. Es el mismo texto que las notas del orador (tecla **N**) |
 | **Versión online** | [Artifact de claude.ai](https://claude.ai/artifact/VGxNUpdNYNef3kpWnNUqRX) (privado: hay que compartirlo para que lo vea el resto del equipo) |
-| **Estado** | 🟡 **En revisión**: FM pidió subirlo (2026-12-08). Falta la **validación de los 4 en la reunión del 2026-12-08**, que cada uno revise su parte del speech y el ensayo |
+| **Estado** | ✅ **Validada por los 4** en la reunión del 2026-12-08 y **presentada en el Final regular el 9/12** *(FM)* |
 | **Ticket** | [Armar la presentación v2 del Final regular (9/12)](https://trello.com/c/CNmqPSc5) |
 | **Estructura y reparto** | Aprobados por FM el 2026-12-07 → [bitácora](../../../bitacora/2026-12-07-preparacion-final.md) |
 | **Armada con** | Claude Code, a pedido de FM. Ver la [declaración de uso de IA](../../00-proyecto/declaracion-uso-ia.md) |

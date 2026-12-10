@@ -3,29 +3,35 @@
 Definición y evidencia del producto FraudLens: problema, usuarios, solución y MVP. Los documentos
 pueden ser hipótesis o borradores; cada uno indica su estado.
 
-| Documento | Contenido | Cuándo se completa | Estado |
-|---|---|---|---|
-| [`problema.md`](problema.md) | Definición del problema, contexto y evidencia | Clases 1-2 | 🟡 Iniciado |
-| [`requerimientos-funcionales-mvp.md`](requerimientos-funcionales-mvp.md) | Requerimientos y casos de uso del MVP — **borrador de ML, sin aprobar** | — | 🟡 En revisión |
-| `usuarios.md` | Segmentación, target, personas | Clase 2 | 🔲 Pendiente |
-| `user-research.md` | Encuestas, entrevistas, observación y hallazgos | Clase 3 | 🟡 Entrevistas A/B registradas; encuesta C pendiente |
-| `solucion.md` | Ideación, alternativas y solución elegida | Clase 4 | 🔲 Pendiente |
-| `benchmarking.md` | Competencia, diferenciación, Océano Azul | Clase 4 | 🔲 Pendiente |
-| `roadmap.md` | Evolución prevista del producto | Clase 4 | 🔲 Pendiente |
-| `modelo-negocio.md` | BMC y P&L | Bloque 2 | 🔲 Pendiente |
-| [`user-flows.md`](user-flows.md) | Guion de los 5 User Flow del MVP + [dibujo en FigJam](https://www.figma.com/board/tKo7wt7bStXRCGCLNzqlRA) generado por Claude Code — **propuesta de FM, sin revisar** | — | 🟡 Borrador (FM) |
-| [`user-story-map.md`](user-story-map.md) | User Story Mapping del MVP: objetivo, recorrido del analista y línea de R1 — **propuesta de FM, sin validar** | — | 🟡 Borrador (FM) |
-| [`alcance-mvp-moscow.md`](alcance-mvp-moscow.md) | Qué queda fuera del MVP (lista unificada) y borrador de MoSCoW — **borrador, sin decidir** | — | 🟡 Borrador (FM) |
-| [`analisis-mercado-ia-y-costo-de-tokens.md`](analisis-mercado-ia-y-costo-de-tokens.md) | Análisis de mercado: cómo integrar modelos de IA más potentes cuidando el costo de tokens (Sift, Stripe, Mastercard, AWS, Microsoft, Anthropic, OpenAI, FrugalGPT) y 4 opciones para FraudLens | — | 🟡 Análisis, sin decisión |
-| [`demo/intro/`](demo/intro/README.md) | Intro narrada del Final (video de 39,6 s), con sus escenas y cómo regenerarla | Final 9/12 | ✅ Aprobada por FM |
-| [`wireframes.md`](wireframes.md) | Wireframes low-fi desktop en Figma, basados en el prototipo — **borrador de MDV, sin revisar** | — | 🟡 En curso (2 de 9) |
-| [`prototipo.md`](prototipo.md) | Prototipo de FGR: qué hay, qué falta y honestidad académica | — | 🟡 Sin documentar del todo |
-| [`mvp.md`](mvp.md) | Repositorio, arquitectura declarada y verificación pública de la base MVP de ML | — | 🟡 Base técnica disponible; alcance funcional aún no verificado |
-| `arquitectura.md` | Stack, componentes, modelo de IA | Sprint 1 | 🔲 Pendiente |
-| [`datos.md`](datos.md) | Dataset: 3 candidatos pre-seleccionados, criterios de elección y métricas | — | 🟡 Candidatos cargados |
-| [`typesafe-jev.md`](typesafe-jev.md) | Investigación de TypeSafe AI (modelo Jev) y arquitectura propuesta con diagramas Mermaid — **borrador de MDV, sin aprobar** | — | 🟡 Borrador |
-| `metricas.md` | OKRs y KPIs | 4/11 | 🔲 Pendiente |
-| [`identidad-visual.md`](identidad-visual.md) | Brief de marca: tono, referencias, paleta y tipografía | — | 🔨 En curso (FM) |
-| [`prompts-nano-banana.md`](prompts-nano-banana.md) | Prompts para generar isotipos, paletas, mockups y tipografía | — | ✅ Listos para usar |
-| [`identidad/paleta.md`](identidad/paleta.md) | Paleta violeta con contrastes WCAG verificados | — | 🟡 A aprobar |
-| [`identidad/analisis-generacion-01.md`](identidad/analisis-generacion-01.md) | Análisis de la primera generación y shortlist | — | ✅ |
+| Documento | Contenido | Estado al cierre (10/12) |
+|---|---|---|
+| [`problema.md`](problema.md) | Problema, Árbol de Problemas, 5 Por Qué, "¿Cómo podríamos…?", narrativa y líneas futuras | 🟢 Avanzado |
+| [`usuarios.md`](usuarios.md) | Segmentación, 3 perfiles, User Persona y Mapas de Empatía | 🟡 User Persona y Mapas en borrador con huecos marcados |
+| [`user-research.md`](user-research.md) | Plan de research, entrevistas y encuesta | 🟢 Entrevistas A y B realizadas; encuesta C con respuestas |
+| [`encuesta-perfil-c-respuestas.md`](encuesta-perfil-c-respuestas.md) | Respuestas anonimizadas de la encuesta a usuarios finales | ✅ Datos cargados |
+| [`encuesta-perfil-c-analisis.md`](encuesta-perfil-c-analisis.md) | Análisis de la encuesta | 🟡 Primer análisis |
+| [`ideacion.md`](ideacion.md) | Ideación, alternativas y grilla de priorización | 🟡 Borrador |
+| [`benchmarking.md`](benchmarking.md) | Competencia, curva de valor y Océano Azul | 🟢 Primera vuelta hecha |
+| [`modelo-negocio.md`](modelo-negocio.md) | Business Model Canvas | 🟡 Hipótesis, sin validar con clientes. El P&L no se hizo |
+| [`requerimientos-funcionales-mvp.md`](requerimientos-funcionales-mvp.md) | Requerimientos y casos de uso del MVP — **escritos por ML** | 🟡 Borrador |
+| [`user-story-map.md`](user-story-map.md) | User Story Mapping del MVP: objetivo, recorrido del analista y releases | 🟡 Propuesta del equipo |
+| [`alcance-mvp-moscow.md`](alcance-mvp-moscow.md) | Qué queda fuera del MVP (lista unificada) y MoSCoW | 🟡 Borrador |
+| [`user-flows.md`](user-flows.md) | Los 5 User Flow del MVP + [dibujo en FigJam](https://www.figma.com/board/tKo7wt7bStXRCGCLNzqlRA) | 🟡 Propuesta |
+| [`product-backlog-borrador.md`](product-backlog-borrador.md) | Product Backlog: historias de usuario con criterios de aceptación, sin estimar | 🟡 Borrador |
+| [`wireframes.md`](wireframes.md) | Wireframes low-fi en Figma | 🟡 2 de 9; los reemplazó la interfaz del prototipo |
+| [`prototipo.md`](prototipo.md) | Prototipo de FGR: qué hay, qué falta y honestidad académica | 🟢 Documentado |
+| [`mvp.md`](mvp.md) | Repositorio, arquitectura y verificación del MVP | 🟢 MVP desplegado |
+| [`datos.md`](datos.md) | Datasets candidatos, criterios de elección y métricas | 🟡 Candidatos cargados |
+| [`typesafe-jev.md`](typesafe-jev.md) | Investigación de TypeSafe AI (modelo Jev) — **borrador de MDV** | 🟡 Borrador |
+| [`analisis-mercado-ia-y-costo-de-tokens.md`](analisis-mercado-ia-y-costo-de-tokens.md) | Cómo integrar modelos de IA más potentes cuidando el costo de tokens: 4 opciones | 🟡 Análisis, sin decisión del equipo |
+| [`spec-billetera-demo.md`](spec-billetera-demo.md) · [`spec-ecommerce-tiendanube-demo.md`](spec-ecommerce-tiendanube-demo.md) | Specs de las dos demos cliente (decisión 0008) | 🟡 Borrador |
+| [`demo/`](demo/) | Videos: [intro narrada](demo/intro/README.md), [demo v2](demo/demo-v2/README.md) y el video original de 40 s | ✅ Usados en el Final |
+| [`analisis/`](analisis/README.md) | Análisis con los 6 Sombreros de cada decisión | 🟡 El sombrero rojo lo completa el equipo |
+| [`identidad-visual.md`](identidad-visual.md) · [`identidad/`](identidad/paleta.md) | Brief de marca, paleta, logo y tipografía (IBM Plex Sans) | ✅ Decidida |
+| [`prompts-nano-banana.md`](prompts-nano-banana.md) · [`identidad/analisis-generacion-01.md`](identidad/analisis-generacion-01.md) | Prompts y análisis de la exploración visual con IA | ✅ |
+
+**No se hicieron como documento aparte:**
+- la solución elegida está en [`ideacion.md`](ideacion.md) y en la narrativa de [`problema.md`](problema.md);
+- el roadmap está en las líneas futuras de [`problema.md`](problema.md#líneas-futuras--próximas-versiones) y en los releases de [`user-story-map.md`](user-story-map.md);
+- la arquitectura está en [`mvp.md`](mvp.md) y en el repositorio del MVP;
+- los OKR y KPI no se hicieron.

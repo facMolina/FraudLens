@@ -55,7 +55,7 @@ documentado, no de nada inventado — el link a la fuente va al lado de cada una
 | Idea | De dónde sale |
 |---|---|
 | El volumen de casos que llegan a revisión humana | [Borrador ERRC](../01-clases/clase-06-oceano-azul.md#32-las-cuatro-acciones-aplicadas-a-fraudlens--borrador-para-discutir) |
-| Los falsos positivos (rechazar una compra legítima) | Mismo borrador + [Perfil C en `usuarios.md`](usuarios.md#perfil-c--consumidor-con-fraude-o-rechazo-indebido) — es el costo invisible que el equipo ya identificó |
+| Los falsos positivos (rechazar una compra legítima) | Mismo borrador + [Perfil C en `usuarios.md`](usuarios.md#perfil-c--usuario-final-de-una-fintech-billetera-virtual-o-pasarela-de-pago) — es el costo invisible que el equipo ya identificó |
 
 ### ⊕ Incrementar
 

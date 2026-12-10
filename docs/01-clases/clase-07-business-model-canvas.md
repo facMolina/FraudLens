@@ -93,7 +93,7 @@ recomienda esta última)*.
 |---|---|---|
 | Los 9 bloques del BMC ya están cubiertos como hipótesis | Se armaron el 14/9, antes de tener esta clase — coinciden con la estructura real que enseñó el docente | [`modelo-negocio.md`](../05-producto/modelo-negocio.md) |
 | Falta el **P&L** (costos en HH, egresos/ingresos, viabilidad) | Es lo único de esta clase que no está cubierto todavía en el proyecto | ⬜ Nuevo, sin empezar |
-| El modelo de ingresos elegido (suscripción) coincide con una técnica válida del docente | Confirma que no se inventó una categoría rara — es una de las 5 técnicas dadas en clase | [`modelo-negocio.md`](../05-producto/modelo-negocio.md#5-fuentes-de-ingreso--⬜-hipótesis-sin-confirmar) |
+| El modelo de ingresos elegido (suscripción) coincide con una técnica válida del docente | Confirma que no se inventó una categoría rara — es una de las 5 técnicas dadas en clase | [`modelo-negocio.md`](../05-producto/modelo-negocio.md#5-fuentes-de-ingreso---hipótesis-sin-confirmar) |
 | "Terminar de armar el MVP en su totalidad" (research → solución → benchmarking → roadmap → costos) es el pedido explícito para la próxima clase | Ya tenemos research (bloqueado), solución/narrativa, benchmarking y roadmap — **sólo falta costos** | Ver sección 4 |
 
 ---

@@ -6,6 +6,8 @@ respuesta, y si la respuesta cambia el rumbo del proyecto se registra además co
 
 **Prioridad:** 🔴 bloqueante · 🟡 importante · 🟢 puede esperar
 
+> ⬛ **Cierre del proyecto (2026-12-10):** las preguntas que no se resolvieron quedan marcadas como **sin resolver al cierre**. No se completaron con respuestas supuestas.
+
 ## 📅 Regla del equipo: cuándo se pregunta
 
 Las preguntas al docente **no se acumulan ni se adelantan**. Cada una tiene su momento:
@@ -25,34 +27,34 @@ de Trello con esa fecha de vencimiento.
 | [P-02](#p-02) | ¿El problema ya está aprobado por los docentes? | 🔴 | Docente | ✅ **Resuelta** |
 | [P-03](#p-03) | ¿El equipo queda con 4 integrantes? | 🔴 | Docente | ✅ **Resuelta** |
 | [P-04](#p-04) | ¿Cuál es el calendario real de 2C 2026? | 🔴 | Docente | ✅ **Resuelta** |
-| [P-05](#p-05) | ¿Dónde vive el código del MVP? | 🔴 | Equipo | 🟡 **Parcial** |
-| [P-06](#p-06) | ¿Qué datos reales vamos a usar? | 🔴 | Equipo | 🟡 **Parcial** |
-| [P-07](#p-07) | ¿Quién es el usuario objetivo? | 🔴 | Equipo | 🟡 **Parcial** |
+| [P-05](#p-05) | ¿Dónde vive el código del MVP? | 🔴 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🟡 **Parcial** |
+| [P-06](#p-06) | ¿Qué datos reales vamos a usar? | 🔴 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🟡 **Parcial** |
+| [P-07](#p-07) | ¿Quién es el usuario objetivo? | 🔴 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🟡 **Parcial** |
 | [P-08](#p-08) | ¿Qué roles toma cada integrante? | 🟡 | Equipo | ✅ **Resuelta** |
 | [P-09](#p-09) | ¿Cómo se estructura el tablero de Trello? | 🟡 | Equipo | ✅ **Resuelta** |
-| [P-10](#p-10) | ¿Qué stack tecnológico usamos? | 🟢 | Equipo | 🔲 Abierta — stack implementado en el repo del MVP; falta confirmación del equipo, 6 Sombreros y decisión numerada |
+| [P-10](#p-10) | ¿Qué stack tecnológico usamos? | 🟢 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta — stack implementado en el repo del MVP; falta confirmación del equipo, 6 Sombreros y decisión numerada |
 | [P-11](#p-11) | ¿Cuál es el dataset de casos de prueba del MVP? | 🟡 | Equipo | ✅ **Resuelta** |
-| [P-12](#p-12) | ¿En qué estado está el User Research? | 🔴 | Equipo | 🟡 **Parcial** — evidencia inicial registrada; falta validación del equipo |
-| [P-13](#p-13) | ¿Qué entregables de las Clases 2, 3 y 4 ya están hechos? | 🔴 | Equipo | 🔲 Abierta |
+| [P-12](#p-12) | ¿En qué estado está el User Research? | 🔴 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🟡 **Parcial** — evidencia inicial registrada; falta validación del equipo |
+| [P-13](#p-13) | ¿Qué entregables de las Clases 2, 3 y 4 ya están hechos? | 🔴 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
 | [P-14](#p-14) | ¿Cuándo es la Clase 5 y qué pide? | 🔴 | Equipo | ✅ **Resuelta** |
-| [P-15](#p-15) | ¿Qué se hace con el documento de requerimientos de ML? | 🟡 | Equipo | 🔲 Abierta |
-| [P-16](#p-16) | ¿El ejercicio de los 4 ejes (Clase 3) se aplica al problema del proyecto? | 🟢 | Docente | 🔲 Abierta |
+| [P-15](#p-15) | ¿Qué se hace con el documento de requerimientos de ML? | 🟡 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
+| [P-16](#p-16) | ¿El ejercicio de los 4 ejes (Clase 3) se aplica al problema del proyecto? | 🟢 | Docente | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
 | [P-17](#p-17) | Las 400 respuestas, ¿son sólo de la encuesta o del total? | 🟢 | Docente | ✅ **Resuelta** |
-| [P-18](#p-18) | Los 3 usuarios del Design Thinking, ¿son 3 personas o 3 perfiles? | 🔴 | Docente 📅 2/9 | 🔲 Abierta |
-| [P-19](#p-19) | Huecos del cronograma oficial (retro 2, Sprint Review repetido, The Pitch) | 🟡 | Docente 📅 25/11 | 🟡 **Parcial** — el resto *no se persigue* (FM); The Pitch sigue con su tarjeta |
-| [P-20](#p-20) | ¿Cómo se mapea la numeración de los decks con la del cronograma? | 🟢 | Docente 📅 2/9 | 🔲 Abierta |
-| [P-21](#p-21) | ¿Qué significa "Problem Statement **validado**"? | 🔴 | Docente 📅 2/9 | 🔲 Abierta |
-| [P-22](#p-22) | ¿Se aprueba la taxonomía de etiquetas propuesta? | 🟡 | Equipo | 🔲 Abierta |
+| [P-18](#p-18) | Los 3 usuarios del Design Thinking, ¿son 3 personas o 3 perfiles? | 🔴 | Docente 📅 2/9 | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
+| [P-19](#p-19) | Huecos del cronograma oficial (retro 2, Sprint Review repetido, The Pitch) | 🟡 | Docente 📅 25/11 | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🟡 **Parcial** — el resto *no se persigue* (FM); The Pitch sigue con su tarjeta |
+| [P-20](#p-20) | ¿Cómo se mapea la numeración de los decks con la del cronograma? | 🟢 | Docente 📅 2/9 | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
+| [P-21](#p-21) | ¿Qué significa "Problem Statement **validado**"? | 🔴 | Docente 📅 2/9 | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
+| [P-22](#p-22) | ¿Se aprueba la taxonomía de etiquetas propuesta? | 🟡 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
 | [P-23](#p-23) | ¿El nombre FraudLens está disponible para usar en Argentina? | 🟡 | Equipo | ✅ **Resuelta** |
-| [P-24](#p-24) | ¿Qué formato de Grilla de Priorización espera el docente? | 🟢 | Docente | 🔲 Abierta |
-| [P-25](#p-25) | ¿Tenemos acceso a la API de TypeSafe (Jev)? | 🟡 | Equipo | 🟡 **Parcial** — hay consola, falta saldo |
-| [P-26](#p-26) | ¿Qué hace TypeSafe con los datos que recibe? | 🟡 | Equipo | 🔲 Abierta |
-| [P-27](#p-27) | ¿Qué texto/contexto real tendríamos para pasarle a Jev? | 🟡 | Equipo | 🔲 Abierta |
+| [P-24](#p-24) | ¿Qué formato de Grilla de Priorización espera el docente? | 🟢 | Docente | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
+| [P-25](#p-25) | ¿Tenemos acceso a la API de TypeSafe (Jev)? | 🟡 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🟡 **Parcial** — hay consola, falta saldo |
+| [P-26](#p-26) | ¿Qué hace TypeSafe con los datos que recibe? | 🟡 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
+| [P-27](#p-27) | ¿Qué texto/contexto real tendríamos para pasarle a Jev? | 🟡 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
 | [P-28](#p-28) | ¿Qué fecha tienen las clases 09 y 10 y cómo se numeran? | 🟢 | Equipo | ✅ **Resuelta** |
 | [P-29](#p-29) | ¿Quién ocupa los roles de Scrum (Product Owner, Scrum Master)? | 🟡 | Equipo · Docente | ✅ **Resuelta** |
-| [P-30](#p-30) | ¿Con qué herramienta registramos el Product Backlog? | 🟡 | Equipo | 🔲 Abierta |
+| [P-30](#p-30) | ¿Con qué herramienta registramos el Product Backlog? | 🟡 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
 | [P-31](#p-31) | ¿Cuándo arranca el Sprint 1, cuántos sprints hay y se estima el backlog? | 🟡 | Docente 📅 próxima clase | ✅ **Resuelta** *(por FM)* |
-| [P-32](#p-32) | ¿Qué actores escriben Historias de Usuario, dado "no hay un único usuario" y la decisión 0005? | 🟡 | Equipo | 🔲 Abierta |
+| [P-32](#p-32) | ¿Qué actores escriben Historias de Usuario, dado "no hay un único usuario" y la decisión 0005? | 🟡 | Equipo | ⬛ **Sin resolver al cierre del proyecto (10/12)** — estado previo: 🔲 Abierta |
 
 ---
 

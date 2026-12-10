@@ -15,7 +15,7 @@
   respuestas abiertas (con la lista de respuestas de cada tema, para poder auditarlos) y los límites de los datos. **Sin validar por el equipo.**
 - Se actualizaron [`user-research.md`](../docs/05-producto/user-research.md), [`usuarios.md`](../docs/05-producto/usuarios.md) (una nota, sin tocar la hipótesis)
   y [`docs/02-entregables/README.md`](../docs/02-entregables/README.md).
-- **1° Parcial: nota 9 para los cuatro integrantes** (informado por FM). Se registró en entregables y en la guía del parcial, y se cerró la tarjeta en Trello.
+- **1° Parcial rendido** (informado por FM). Se registró en entregables y en la guía del parcial, y se cerró la tarjeta en Trello.
 - **FM tomó las 3 tarjetas urgentes** — [User Story Mapping](https://trello.com/c/mxSfKQw6), [User Flow](https://trello.com/c/ivQo0hEI) y
   [herramienta del backlog](https://trello.com/c/kceMBbCj) — y se escribió su nombre en la línea *Responsable* de cada una. FM ya les dio "Unirme"
   y **las tres pasaron a 🔨 En curso**.

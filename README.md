@@ -5,6 +5,44 @@
 
 ---
 
+# 📚 Para el docente: cómo leer este repositorio
+
+**FraudLens** es un motor antifraude con IA que complementa el sistema que ya tiene una fintech o un
+banco: analiza cada transacción con el historial del usuario y devuelve una decisión con sus motivos.
+
+Este repositorio es el **centro de cómputos** del TIF: el registro de todo lo que el equipo definió,
+hizo y decidió durante la cursada ([decisión 0001](docs/03-decisiones/0001-repo-como-centro-de-computos.md)).
+El código del MVP vive en [su propio repositorio](https://github.com/mateolewinzon/fraudlens) y está
+desplegado en **https://fraudlens-two.vercel.app**.
+
+| Integrante | Legajo |
+|---|---|
+| Diaz Valdez, Mateo | 1192969 |
+| Guerrero Rojas, Francisco Daniel | 1042529 |
+| Lewinzon, Mateo | 1151641 |
+| Molina, Facundo Roman | 1115862 |
+
+### Por dónde empezar
+
+| Para ver… | Abrí… |
+|---|---|
+| La **presentación del Final** (9/12) | [`docs/02-entregables/presentacion-final/`](docs/02-entregables/presentacion-final/README.md): HTML que se abre sin internet, speech y videos |
+| El **problema** | [`problema.md`](docs/05-producto/problema.md): Árbol de Problemas, 5 Por Qué y narrativa |
+| Los **usuarios** y el **research** | [`usuarios.md`](docs/05-producto/usuarios.md) · [`user-research.md`](docs/05-producto/user-research.md): entrevistas con expertos y encuesta |
+| La **estrategia** | [`benchmarking.md`](docs/05-producto/benchmarking.md) (Océano Azul) · [`modelo-negocio.md`](docs/05-producto/modelo-negocio.md) (BMC) |
+| El **producto** | [`user-story-map.md`](docs/05-producto/user-story-map.md) · [`alcance-mvp-moscow.md`](docs/05-producto/alcance-mvp-moscow.md) · [`mvp.md`](docs/05-producto/mvp.md) · [índice completo](docs/05-producto/README.md) |
+| Las **decisiones**, cada una con su análisis de 6 Sombreros | [`docs/03-decisiones/`](docs/03-decisiones/README.md) · [`docs/05-producto/analisis/`](docs/05-producto/analisis/README.md) |
+| La **teoría** aplicada al proyecto | [`docs/01-clases/`](docs/01-clases/README.md): cada clase con su bajada a FraudLens |
+| **Quién hizo qué** | [`registro/historial-aportes.md`](registro/historial-aportes.md) · [`bitacora/`](bitacora/README.md) · el [tablero de Trello](https://trello.com/b/iUaTi33p/fraudlens-analizador-probabilidad-de-fraude) |
+| El **uso de IA** | [`declaracion-uso-ia.md`](docs/00-proyecto/declaracion-uso-ia.md), según los lineamientos de la UADE |
+| Los **entregables** y su estado | [`docs/02-entregables/`](docs/02-entregables/README.md) |
+| Lo que **quedó sin resolver** | [`preguntas-abiertas.md`](docs/00-proyecto/preguntas-abiertas.md) |
+
+> Los documentos marcan su estado (borrador, propuesta, validado) y la fuente de cada dato. Donde
+> faltaba un dato se dejó un hueco explícito (⬜) en lugar de completarlo con supuestos.
+
+---
+
 # 👋 ¿Sos del equipo y es tu primera vez acá? Leé esto
 
 ## Qué es este repositorio

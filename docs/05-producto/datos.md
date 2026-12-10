@@ -74,4 +74,4 @@ más cada cosa.
 ## Honestidad académica
 
 Los 3 datasets van **citados con autor y link** en el documento final y en el pitch. Ver
-[`prototipo.md`](prototipo.md#️-honestidad-académica--hay-que-dejarlo-escrito).
+[`prototipo.md`](prototipo.md).

@@ -152,7 +152,7 @@ comportamientos anómalos"*) + rol descripto en [usuarios.md](usuarios.md#perfil
 > [decisión 0004](../03-decisiones/0004-enfoque-cliente-fintech-bancos.md) — conservando la
 > autoría original de la fórmula y el criterio de FGR.
 
-Fuente: [usuarios.md](usuarios.md#perfil-b--responsable-de-riesgoproducto-en-una-fintech-o-banco-tradicional).
+Fuente: [usuarios.md](usuarios.md#perfil-b--analista-de-producto-en-una-fintech-o-banco-tradicional).
 
 ### C — Usuario final de una fintech/billetera/pasarela *(el que lo sufre)*
 

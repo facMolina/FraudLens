@@ -7,16 +7,16 @@
 
 | Instancia | Fecha | Estado | Notas |
 |---|---|---|---|
-| 🔴 **1° PARCIAL** | **miércoles 16/9** | ✅ **Nota 9 — los 4 integrantes** | Instancia de evaluación 1 de 2. *Nota informada por FM (2026-10-07); la devolución cualitativa del docente no está registrada* |
-| Entregable: Solución elegida + narrativa | miércoles 23/9 | 🔲 | Clase de Taller de Oratoria |
-| Entregable: Product Backlog | miércoles 14/10 | 🔲 | Sprint Review 1 · Retrospectiva grupal 1 · **Se entrega sin estimar** *(FM, 2026-10-07)* |
-| Entregable: Prototipo clickeable (Figma \| Código) | miércoles 21/10 | 🔲 | Taller UX/UI · Sprint Review 1 |
-| 🚨 **2da. Entrega: Prototipo v1** | **miércoles 28/10** | 🔲 | Sprint Review 2 |
-| 🔴 **2° PARCIAL** | **miércoles 11/11** | 🔲 | Instancia de evaluación 2 de 2 |
-| 🚨 **Entrega documentación final** | **miércoles 18/11** | 🔲 | Presentación Story Telling |
-| **RECUPERATORIO / FINAL ADELANTADO** | miércoles 25/11 | 🔲 | Sólo se recupera **una** de las dos instancias |
-| **Simulacro The Pitch** + entrega documentación final | miércoles 2/12 | 🔲 | |
-| **FINAL REGULAR** | miércoles 9/12 | 🟡 | **Presentación v2:** [HTML sin internet, speech y fuente](presentacion-final/README.md) *(FM con Claude Code, 2026-12-08)* · Versión anterior: [deck en Canva](https://canva.link/uquesoyl0g5wknc) *(FGR, 2026-12-07)* · Sin demo en vivo: [guion de respaldo](presentacion-final/guion-demo.md) |
+| 🔴 **1° PARCIAL** | **miércoles 16/9** | ✅ Rendido | Instancia de evaluación 1 de 2 · [guía del parcial](../00-proyecto/guia-1er-parcial.md) |
+| Entregable: Solución elegida + narrativa | miércoles 23/9 | ⬜ Sin registro de la entrega | Contenido en [`ideacion.md`](../05-producto/ideacion.md) y [`problema.md`](../05-producto/problema.md#narrativa-de-la-propuesta-de-solución) |
+| Entregable: Product Backlog | miércoles 14/10 | ⬜ Sin registro de la entrega | Se entrega sin estimar *(FM, 2026-10-07)* · [borrador](../05-producto/product-backlog-borrador.md) |
+| Entregable: Prototipo clickeable (Figma \| Código) | miércoles 21/10 | ⬜ Sin registro de la entrega | [Prototipo](../05-producto/prototipo.md) · [wireframes](../05-producto/wireframes.md) |
+| 🚨 **2da. Entrega: Prototipo v1** | **miércoles 28/10** | ⬜ Sin registro de la entrega | [MVP](../05-producto/mvp.md) |
+| 🔴 **2° PARCIAL** | **miércoles 11/11** | ✅ Rendido | Instancia de evaluación 2 de 2 · [presentación de avances](presentacion-avances/guion.md) |
+| 🚨 **Entrega documentación final** | **miércoles 18/11** | ⬜ Sin registro de la entrega | Presentación Story Telling |
+| **RECUPERATORIO / FINAL ADELANTADO** | miércoles 25/11 | ⬜ Sin registro | Sólo se recupera **una** de las dos instancias |
+| **Simulacro The Pitch** + entrega documentación final | miércoles 2/12 | ⬜ Sin registro | |
+| **FINAL REGULAR** | miércoles 9/12 | ✅ Rendido | **Presentación v2** (validada por los 4 el 8/12): [HTML sin internet, speech y fuente](presentacion-final/README.md) *(FM con Claude Code, 2026-12-08)* · Versión anterior: [deck en Canva](https://canva.link/uquesoyl0g5wknc) *(FGR, 2026-12-07)* · Sin demo en vivo: [guion de respaldo](presentacion-final/guion-demo.md) |
 
 Estados: 🔲 pendiente · 🟡 en curso · ✅ entregada · ⚠️ con observaciones
 
@@ -38,11 +38,11 @@ Estados: 🔲 pendiente · 🟡 en curso · ✅ entregada · ⚠️ con observac
 
 | Taller | Fecha | Estado |
 |---|---|---|
-| Taller de Oratoria | 23/9 | 🔲 |
-| Taller de Escritura | 30/9 | 🔲 |
-| Taller Liderazgo de Equipos (Coaching) | 30/9 | 🔲 |
-| Taller de Retrospectivas | 7/10 | 🔲 |
-| Taller UX/UI | 21/10 | 🔲 |
+| Taller de Oratoria | 23/9 | [Nota de clase](../01-clases/clase-05-oratoria-y-storytelling.md) |
+| Taller de Escritura | 30/9 | ⬜ Sin registro |
+| Taller Liderazgo de Equipos (Coaching) | 30/9 | ⬜ Sin registro |
+| Taller de Retrospectivas | 7/10 | [Nota de clase](../01-clases/clase-12-taller-retrospectivas.md) |
+| Taller UX/UI | 21/10 | [Nota de clase](../01-clases/clase-13-taller-diseno-ux-ui.md) |
 
 ## Contenido del documento entregable
 
@@ -58,17 +58,17 @@ la sumatoria de lo que vamos produciendo clase a clase:
 | Benchmarking / Océano Azul | Competencia y diferenciación | [`docs/05-producto/benchmarking.md`](../05-producto/benchmarking.md) | 🟢 Primera vuelta hecha — es continuo |
 | Roadmap | Evolución del producto | [`problema.md` — Líneas futuras](../05-producto/problema.md#líneas-futuras--próximas-versiones) | 🟡 Lista inicial, sin priorizar |
 | Modelo de negocio | BMC · P&L | [`docs/05-producto/modelo-negocio.md`](../05-producto/modelo-negocio.md) | 🟡 BMC como hipótesis, sin validar. Falta P&L |
-| Planificación ágil | Sprints, historias de usuario, estimaciones | [Clase 09](../01-clases/clase-09-agile-scrum-kanban.md) · [Clase 10](../01-clases/clase-10-user-story-mapping-y-backlog.md) *(teoría cargada)* | 🔲 **Backlog no empezado** — es el entregable del 14/10 |
+| Planificación ágil | Sprints, historias de usuario, estimaciones | [User Story Map](../05-producto/user-story-map.md) · [MoSCoW](../05-producto/alcance-mvp-moscow.md) · [Product Backlog](../05-producto/product-backlog-borrador.md) · [User Flows](../05-producto/user-flows.md) | 🟡 Propuesta del equipo, sin estimar |
 | Diseño | Identidad visual, logo, paleta de colores | [`docs/05-producto/identidad/`](../05-producto/identidad/) | ✅ Cerrado |
-| Métricas | OKRs · KPIs | ⬜ | 🔲 No empezado |
-| Producto | MVP funcionando + demo | [`docs/05-producto/mvp.md`](../05-producto/mvp.md) · [`prototipo.md`](../05-producto/prototipo.md) | 🟡 MVP en `main` con alta, historial, decisión con IA (Groq) e interfaz migrada del prototipo *(2026-11-11)*. Falta decidir modelo de IA y stack (P-10) |
-| Retrospectivas | Las 4 retros + Big Retro | ⬜ | 🔲 Todavía no llegamos a esa etapa del cronograma |
+| Métricas | OKRs · KPIs | — | ⬜ No se hizo |
+| Producto | MVP funcionando + demo | [`mvp.md`](../05-producto/mvp.md) · [`prototipo.md`](../05-producto/prototipo.md) · [videos](../05-producto/demo/demo-v2/README.md) | 🟢 MVP desplegado en `fraudlens-two.vercel.app`, con decisión por IA (Groq), panel y pantalla `/demo` para celular |
+| Retrospectivas | Las 4 retros + Big Retro | [`retrospectivas.md`](../04-metodologia/retrospectivas.md) | ⬜ Plantilla armada; las retros no quedaron registradas |
 | **Declaración de uso de IA** | Herramientas, alcance, validación, responsabilidad | [`docs/00-proyecto/declaracion-uso-ia.md`](../00-proyecto/declaracion-uso-ia.md) | ✅ Escrita |
 
-## Pendientes inmediatos
+## Histórico
 
-👉 **[Pendientes para la Clase 5](pendientes-clase-05.md)** — 17 tickets redactados y listos para
-cargar en Trello, con lo que pidió la Clase 4 más la deuda de clases anteriores.
+- [Pendientes para la Clase 5](pendientes-clase-05.md): 17 tickets redactados en su momento para cargar en Trello.
+- [Plan de la presentación de avances](plan-presentacion-avances.md) del 2° Parcial.
 
 ## Checklist previo a cada entrega
 
