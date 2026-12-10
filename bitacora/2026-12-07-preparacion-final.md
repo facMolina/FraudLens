@@ -52,7 +52,7 @@
 | Tarea | Responsable | Para cuándo |
 |---|---|---|
 | Elegir la opción de IA y costo de tokens (6 Sombreros + decisión 0009) | Equipo | ⬜ |
-| Registrar de qué sitio salió la música de la intro y su licencia | FM | antes del 9/12 |
+| ~~Registrar de qué sitio salió la música de la intro y su licencia~~ → Pixabay, licencia de uso libre (FM, 2026-12-10) | FM | ✅ |
 | Revisar y mergear el PR #24 del MVP (pantalla `/demo` del QR) y probar la URL de producción desde un celular con datos móviles | Equipo | antes del 9/12 |
 | Plan B del QR si falla internet en el aula | ⬜ | antes del 9/12 |
 | **Validar la presentación v2 entre los 4** en la reunión del 2026-12-08: contenido y speech de cada uno ([`guion.md`](../docs/02-entregables/presentacion-final/guion.md)). Tarjeta: https://trello.com/c/CNmqPSc5 (👀 En revisión) | Equipo | 2026-12-08 |

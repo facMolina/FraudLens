@@ -32,4 +32,4 @@
 
 | Tarea | Responsable | Para cuándo |
 |---|---|---|
-| Registrar de qué sitio salió la música de los videos y su licencia | FM | ⬜ |
+| ~~Registrar de qué sitio salió la música de los videos y su licencia~~ → Pixabay, licencia de uso libre (FM) | FM | ✅ |

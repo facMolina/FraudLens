@@ -8,7 +8,7 @@
 | **Pantallas** | **Recreadas en HTML** con IBM Plex Sans, a partir de las del video de FGR *(decisión de FM, 2026-12-07)*. No son capturas de la app real: el video lo aclara en el pie |
 | **Datos** | Montos, comercios, países, puntaje (0,85) y motivos salen del video de FGR, que corría contra la API real. Las filas viejas del historial son de relleno para que la tabla no quede vacía *(FM aprobó dejarlas, 2026-12-07)* |
 | **Voz (narrada)** | Generada por **FM** con ElevenLabs (voz "Alberto Rodríguez — Serious Narrative"), con el guion de abajo |
-| **Música** | La misma de la [intro](../intro/README.md), otro tramo. ⬜ Falta registrar el sitio de origen y la licencia |
+| **Música** | La misma de la [intro](../intro/README.md), otro tramo: Pixabay, licencia de uso libre *(FM, 2026-12-10)* |
 | **Animación y edición** | Claude Code (HTML, Playwright y ffmpeg) |
 
 ## Momentos

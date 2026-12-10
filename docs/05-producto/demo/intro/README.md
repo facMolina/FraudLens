@@ -7,7 +7,7 @@
 | **Uso** | Abre la presentación del Final y reemplaza las slides de apertura y problema. Cuenta dentro de los 8 minutos *(FM, 2026-12-07)* |
 | **Guion** | Aprobado por FM: versión con porcentajes y sin la mención del BCRA *(FM, 2026-12-07)* |
 | **Voz** | Generada por **FM** con ElevenLabs (voz "Alberto Rodríguez — Serious Narrative") |
-| **Música** | "Digital Technology", de atlasaudio (archivo `atlasaudio-digital-technology-617560.mp3`, aportado por FM). ⬜ Falta registrar de qué sitio se bajó y con qué licencia |
+| **Música** | "Digital Technology", de atlasaudio (archivo `atlasaudio-digital-technology-617560.mp3`, aportado por FM). Descargada de **Pixabay**, con licencia de uso libre *(FM, 2026-12-10)* |
 | **Animación y edición** | Claude Code: escenas en HTML con IBM Plex Sans, capturadas cuadro a cuadro con Playwright y codificadas con ffmpeg |
 | **Ticket** | ⬜ |
 
